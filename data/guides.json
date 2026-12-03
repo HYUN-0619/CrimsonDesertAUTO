@@ -1,8 +1,116 @@
 {
   "query": "붉은사막 공략",
-  "updatedAt": "2026-12-02T01:11:28.401Z",
+  "updatedAt": "2026-12-03T06:13:52.252Z",
   "count": 90,
   "guides": [
+    {
+      "title": "달이 이끄는 이세계 여행 게임 초반 공략, 퀘스트 순서와 전력 31.72K ....",
+      "summary": "사막 길에서 붉은 원 공격을 쓰지만 역시 자동으로 넘어갔다. 이 보스를 잡은 뒤 레벨은 8이 됐고 전력은 29.64K였다. 다음 퀘스트 보상 은화는 20,000으로 단위가 확 커졌다. 이 지역부터는 곰 몬스터가 무리로... ",
+      "link": "https://blog.naver.com/mysecretgames/224502008059",
+      "source": "블로그",
+      "author": "마싯게",
+      "date": "20261203",
+      "thumb": null
+    },
+    {
+      "title": "[공략] 붉은사막 5편, 챕터 4 지식의 대가 가마 수리와 별의 탑",
+      "summary": "이 챕터부터 퍼즐이 본격적으로 나와서, 공략 없이 들어가면 장치 하나 앞에서 한참 서 있게 됩니다.... 확인한 자료: 국내 공략(퀘스트 순서·퍼즐 풀이), 해외 공략 3곳, 공식 패치노트 3건 대조 목차 · 이 글에서... ",
+      "link": "https://blog.naver.com/shibing63/224502504192",
+      "source": "블로그",
+      "author": "그리메 게임연구소",
+      "date": "20261203",
+      "thumb": null
+    },
+    {
+      "title": "[붉은 사막] 미지의 여정 공략: 표류 추적기 획득법 (수중 탈것 위치....",
+      "summary": "#붉은사막 #붉은사막공략 #미지의여정 #붉은사막DLC #붉은사막인핸스드 #표류추적기 #붉은사막표류추적기 #표류추적기획득법 #표류추적기위치 #고대의보관함 #붉은사막수중탈것 #수중탈것 #특수탑승물... ",
+      "link": "https://blog.naver.com/alwaysbehappy8493/224502497926",
+      "source": "블로그",
+      "author": "오늘의 기록, 깡원로그",
+      "date": "20261203",
+      "thumb": null
+    },
+    {
+      "title": "[WoW Forever] 인스턴스 던전 총정리! 레벨별 얼라이언스 & 호드 던전 공....",
+      "summary": "붉은십자군 수도원과 혈투의 전장처럼 여러 구역으로 나뉘는 던전은 실제 입장 구역에 따라 공략이 달라집니다. 3. 초반 레벨업 던전 공략 (13~30레벨) 초반 던전은 캐릭터의 기본 장비를 확보하고 파티... ",
+      "link": "https://blog.naver.com/linear02/224502445290",
+      "source": "블로그",
+      "author": "linear02님의 블로그",
+      "date": "20261203",
+      "thumb": null
+    },
+    {
+      "title": "부처 히어로 초반 숨겨진 상자 1·2·3 맵 위치 총정리, 메도우랜즈·....",
+      "summary": "전문 공략 사이트(butcherhero.ru)의 동선 가이드를 참고해 하나씩 직접 찾아 먹었습니다. 직장인의 퇴근... 2번째 맵: 더스티 걸치 (Dusty Gulch) — 붉은 협곡 위쪽 나무 데크 사막 맵부터는 지형에 고저차가... ",
+      "link": "https://blog.naver.com/dopaminator/224501862176",
+      "source": "블로그",
+      "author": "퇴근 후 도파민 탐구 생활",
+      "date": "20261202",
+      "thumb": null
+    },
+    {
+      "title": "[붉은 사막] 일리야 섬 공략",
+      "summary": "묘한 분위기를 간직한 곳, 일리야 섬에 도착했습니다. \"A place with a mysterious atmosphere— I've arrived at Iliya Island.\" 일리야 섬의 탐험 결과 주요 포인트는 다음과... ",
+      "link": "https://blog.naver.com/thegameiveplayed/224501856006",
+      "source": "블로그",
+      "author": "The game I've played",
+      "date": "20261202",
+      "thumb": null
+    },
+    {
+      "title": "TGA 2026 후보 총정리ㅣ붉은사막·연운도 후보에! 올해의 게임 GOTY 6파....",
+      "summary": "제가 블로그에 공략이랑 소식을 올렸던 붉은사막과 연운이 후보에 있더라고요!   더 게임 어워드 (출처: Kotaku, © Game Awards) ✔ 발표 — 12월 10일 (현지 시간) ✔ GOTY 후보 — 6개 작품 ✔ 한국 관련... ",
+      "link": "https://blog.naver.com/dong_glasses/224501736390",
+      "source": "블로그",
+      "author": "청록",
+      "date": "20261202",
+      "thumb": null
+    },
+    {
+      "title": "[공략] 붉은사막 4편, 회색갈기 동료 모으기와 확장 퀘스트 4줄기",
+      "summary": "Ross가 루소, Morrow가 마우로로 나오니 해외 공략을 참고할 때는 역할로 찾는 편이 빠릅니다. 횃불 아래 붉은 천막 앞에 모인 사람들 (자료: 펄어비스 4. 동료 부탁은 왜 챙겨야 할까? 가방이 늘어나기 때문입니다.... ",
+      "link": "https://blog.naver.com/shibing63/224501501938",
+      "source": "블로그",
+      "author": "그리메 게임연구소",
+      "date": "20261202",
+      "thumb": null
+    },
+    {
+      "title": "붉은사막 키변경방법 날다람쥐 금괴 갤 늑대 서식지 스팀",
+      "summary": "확인하기 #붉은사막 #붉은사막스팀 #붉은사막금괴 #붉은사막늑대얻는법 #붉은사막늑대서식지 #붉은사막날다람쥐 #붉은사막도약의탑 #붉은사막dlc #붉은사막룩비교 #붉은사막공략 #붉은사막데미안무기... ",
+      "link": "https://blog.naver.com/tktkdlak123/224500743513",
+      "source": "블로그",
+      "author": "tktkdlak123님의 블로그",
+      "date": "20261202",
+      "thumb": null
+    },
+    {
+      "title": "[공략] 붉은사막 3편, 회색갈기 캠프 여는 법과 가방 81칸",
+      "summary": "임무 붉은 협곡 사이를 말을 타고 가는 클리프 (자료: 펄어비스) 4. 처음에 놓치기 쉬운 것은? 캠프... 악마 ▶ 붉은사막 1편, 프롤로그와 덜 죽는 법 이제 본격적인 공략 연재로 들어갑니다. 팔요한 자료나... ",
+      "link": "https://blog.naver.com/shibing63/224501454812",
+      "source": "블로그",
+      "author": "그리메 게임연구소",
+      "date": "20261202",
+      "thumb": null
+    },
+    {
+      "title": "제우스 오만의 신 공략: 사막 모래벌레 진동 유인 폭탄 기믹 완벽 정....",
+      "summary": "제우스 오만의 신: 사막 모래벌레와의 사투 많은 게이머들이 '제우스... 모래벌레의 낙하 지점은 붉은 원으로 표시되니, 해당 범위를 빠르게... 이번 공략을 통해 여러분의 레이드 성공률이 크게 높아지기를... ",
+      "link": "https://blog.naver.com/thirdacton/224500369677",
+      "source": "블로그",
+      "author": "기록장",
+      "date": "20261202",
+      "thumb": null
+    },
+    {
+      "title": "[붉은 사막] 미지의 여정 공략: 수중 탈것 황금 상어·분홍 만타 가오....",
+      "summary": "#붉은사막 #붉은사막공략 #미지의여정 #붉은사막DLC #붉은사막인핸스드 #붉은사막황금상어 #황금상어 #붉은사막상어 #붉은사막분홍만타가오리 #분홍만타가오리 #붉은사막만타가오리 #붉은사막수중탈것... ",
+      "link": "https://blog.naver.com/alwaysbehappy8493/224501102278",
+      "source": "블로그",
+      "author": "오늘의 기록, 깡원로그",
+      "date": "20261202",
+      "thumb": null
+    },
     {
       "title": "붉은사막 광선검 루멘 한손검 얻는 방법 위치 공유",
       "summary": "오늘도 붉은사막 공략으로 찾아왔습니다~ 붉은사막 DLC에서 새롭게 추가된 무기가 있습니다. 바로 스타워즈 제다이 광선검이 생각나는 루멘 한손검입니다. 그래서 이번 포스팅에서는 프라그마섬 서쪽 해저 깊은... ",
@@ -31,15 +139,6 @@
       "thumb": null
     },
     {
-      "title": "[붉은 사막] 홍염의 반지, 물 위의 발자국 도전과제",
-      "summary": "\" 붉은사막 : 미지의 대양에서 신나는 탐험 만나시길 바랍니다. \"Wishing you an exciting adventure across the uncharted ocean of Crimson Desert.\"",
-      "link": "https://blog.naver.com/thegameiveplayed/224500260591",
-      "source": "블로그",
-      "author": "The game I've played",
-      "date": "20261201",
-      "thumb": null
-    },
-    {
       "title": "괌은 아쉽고 하와이는 너무 비쌀 때! 장거리 영미권 가성비 끝판왕....",
       "summary": "(에어즈락): 붉은 사막 한가운데 우뚝 솟은 거대한 바위와 쏟아지는 별빛까지, 미국 서부 못지않은 압도적 대자연을 만나는 곳 케언즈 & 브리즈번: 그레이트 배리어 리프의 투명한 바다와 여유로운 휴양 분위기... ",
       "link": "https://blog.naver.com/mikkleaa/224499807918",
@@ -58,15 +157,6 @@
       "thumb": null
     },
     {
-      "title": "[헝그리앱 게임도감 #024] 리니지에서 붉은사막까지! 세계를 뒤흔든 ....",
-      "summary": "[헝그리앱 게임도감 #024] 리니지에서 붉은사막까지! 세계를... 그리고 '붉은사막'의 웅장한 오픈월드까지! 과거에는 해외 명작... 배틀그라운드 #붉은사막 #한국게임산업 #게임개발자 #국뽕 #밥알이 https... ",
-      "link": "https://blog.naver.com/hungryapp0909/224499558108",
-      "source": "블로그",
-      "author": "헝그리앱 게임 뉴스",
-      "date": "20261201",
-      "thumb": null
-    },
-    {
       "title": "붉은사막 Enhanced 보스전이 어려운 이유와 보스별 대응법",
       "summary": "붉은사막 Enhanced 보스전이 어렵게 느껴지는 이유는 보스 체력이나... 보스 공략: 리드 데빌부터 루드비그까지 보스 막히는 지점 대응 리드 데빌 (Reed Devil) 체력 3줄, 2페이즈 토템 5개, 3페이즈 돌진과 붉은... ",
       "link": "https://blog.naver.com/jason_233/224499540397",
@@ -81,15 +171,6 @@
       "link": "https://blog.naver.com/shibing63/224499243285",
       "source": "블로그",
       "author": "그리메 게임연구소",
-      "date": "20261201",
-      "thumb": null
-    },
-    {
-      "title": "붉은사막 초반 플레이 후기 | 하늘길 탐험부터 새로운 권능 획득까....",
-      "summary": "지난번에는 붉은사막 초반에 챙겨두면 좋은 환도와 금괴를 획득하는... 아직 붉은사막에서 경험하지 못한 콘텐츠가 많겠지만, 이번 하늘길... 요즘은 퇴근 후 시간이 나면 자연스럽게 붉은사막부터 켜고 싶을... ",
-      "link": "https://blog.naver.com/kingspoon_yum/224490005466",
-      "source": "블로그",
-      "author": "킹스푼의 게임 | 육아 | 일상 | 여행 아카이브",
       "date": "20261201",
       "thumb": null
     },
@@ -139,24 +220,6 @@
       "thumb": null
     },
     {
-      "title": "[붉은 사막] 에스트라 섬 추가- 거북선 도면 4번",
-      "summary": "https://blog.naver.com/thegameiveplayed/224497126922 에스트라 섬 탐험 요소에서 한 가지 놓친 것이 있어 보완합니다 바로 거북선 제작 도면 4번입니다 \"There's one exploration... ",
-      "link": "https://blog.naver.com/thegameiveplayed/224498496262",
-      "source": "블로그",
-      "author": "The game I've played",
-      "date": "20261130",
-      "thumb": null
-    },
-    {
-      "title": "2027년 출시예정 게임 8종 프리뷰 (페르소나, 파이널판타지, 툼레이더....",
-      "summary": "분위기는 살짝 붉은 사막 느낌? 연출도 괜찮고요. 피라미드 탐험하던 옛날 그 툼레이더 기억하시죠? 그 툼레이더 맞습니다. 1996년 첫 작을 새로 만든 리메이크작품이거든요. 오픈월드처럼 보이는데 탐험이... ",
-      "link": "https://blog.naver.com/kkb031/224498332946",
-      "source": "블로그",
-      "author": "B플러스",
-      "date": "20261130",
-      "thumb": null
-    },
-    {
       "title": "탑마스터 공략 총정리 — 한 번 탭으로 멈추는 탑, 판정부터 재질 · ....",
       "summary": "탑마스터 공략 총정리입니다. 처음 하는 법부터 조작 · 판정 · 점수, 균형 게이지와 휘청 · 무너짐, 재질 12종, 장해물, 아이템 5종, 바람, 풍경과 레벨 곡선, 이어하기까지 게임 안에 들어 있는 것을... ",
       "link": "https://blog.naver.com/asmtv/224498239644",
@@ -166,20 +229,20 @@
       "thumb": null
     },
     {
-      "title": "젤다 야숨 사당 위치 120개 지역별 정리, 사당 지도·개수·숨은 사당",
-      "summary": "어디부터 갈지 막막하다면 큰 흐름은 시리즈 0편 공략 순서 글에서... 젤다 야숨 사당 위치 표 ④ 겔드 사막과 고지 8. 젤다 야숨 숨은 사당... 챌린지 '붉은 달의 밤에' 전투(중급) 샤오·요의 사당 구릉의 탑 서쪽... ",
-      "link": "https://blog.naver.com/mola__mola/224497616203",
-      "source": "블로그",
-      "author": "콘텐츠 찍먹연구소",
-      "date": "20261130",
-      "thumb": null
-    },
-    {
       "title": "베트남 무이네 골프여행 여유로운 1박2일·2박3일 추천 코스 | 씨링크....",
       "summary": "다만 해안가 링크스 코스인 씨링크CC 라운딩과 사막 지프투어를... 홀 공략하는 재미가 살아 있습니다. • 라운딩 날은 온전히 골프와... 풍경과 붉은 모래 계곡 사이로 물이 흐르는 요정의 샘까지... ",
       "link": "https://blog.naver.com/vietnam-father/224491802919",
       "source": "블로그",
       "author": "유하컴퍼니 베트남",
+      "date": "20261130",
+      "thumb": null
+    },
+    {
+      "title": "젤다 야숨 사당 위치 120개 지역별 정리, 사당 지도·개수·숨은 사당",
+      "summary": "어디부터 갈지 막막하다면 큰 흐름은 시리즈 0편 공략 순서 글에서... 젤다 야숨 사당 위치 표 ④ 겔드 사막과 고지 8. 젤다 야숨 숨은 사당... 챌린지 '붉은 달의 밤에' 전투(중급) 샤오·요의 사당 구릉의 탑 서쪽... ",
+      "link": "https://blog.naver.com/mola__mola/224497616203",
+      "source": "블로그",
+      "author": "콘텐츠 찍먹연구소",
       "date": "20261130",
       "thumb": null
     },
@@ -208,69 +271,6 @@
       "source": "블로그",
       "author": "오늘의 기록, 깡원로그",
       "date": "20261130",
-      "thumb": null
-    },
-    {
-      "title": "[붉은 사막] 에스트라 섬 공략",
-      "summary": "다음 개척할 섬은 에스트라 섬입니다. 에스트라 섬으로 이동하는 길에 해저 탐지에서 뭔가가 감지되었지만 이렇다할 만한 걸 못찾아 뒤로하고 일단 섬부터... ",
-      "link": "https://blog.naver.com/thegameiveplayed/224497126922",
-      "source": "블로그",
-      "author": "The game I've played",
-      "date": "20261129",
-      "thumb": null
-    },
-    {
-      "title": "사이버펑크 2077 스토리 요약 및 공략 팁 제5화 : 시한부 선고와 조니 ....",
-      "summary": "CYBERPUNK 2077 · EPISODE 05 (제2막 본격 개막편) 사이버펑크 2077 스토리 요약 및 공략 팁 제5화 : 시한부... 고통 속에 바닥을 기어가 빅터가 준 오메가 블로커 억제제를 삼키자, 비로소 조니의 환영이 붉은 노이즈를... ",
-      "link": "https://blog.naver.com/dongtan1993/224497117338",
-      "source": "블로그",
-      "author": "게임 공략과 요약 아카이브",
-      "date": "20261129",
-      "thumb": null
-    },
-    {
-      "title": "젤다의 전설 시간의 오카리나 스토리 요약 및 공략 팁 제5화 : 용암....",
-      "summary": "석상의 붉은 두 눈 개방, 화염 공룡 킹 도돈고 약점 공략과 고론의 루비까지 [지난 제4화 서사 요약 & 제5화 핵심 관전 포인트] 안개 낀 미로 숲을 돌파해 소꿉친구 사리아로부터 ‘사리아의 노래’를 배운... ",
-      "link": "https://blog.naver.com/dongtan1993/224497098580",
-      "source": "블로그",
-      "author": "게임 공략과 요약 아카이브",
-      "date": "20261129",
-      "thumb": null
-    },
-    {
-      "title": "붉은 사막 스토리 요약 및 전투 공략 팁 제5화 : 가뭄 끝의 희소식과 ....",
-      "summary": "https://www.youtube.com/watch?v=Eu875hvpqhc CRIMSON DESERT · EPISODE 05 (중반부 심층 연재) 붉은 사막 스토리 요약 및 전투 공략 팁 제5화 : 가뭄 끝의 희소식과 제재소에 감도는 전우들의 행방 갈대밭 혈투 이후 찾아온 결정적... ",
-      "link": "https://blog.naver.com/dongtan1993/224497076513",
-      "source": "블로그",
-      "author": "게임 공략과 요약 아카이브",
-      "date": "20261129",
-      "thumb": null
-    },
-    {
-      "title": "Marvel's Wolverine 입문기",
-      "summary": "③붉은 사막 등 조금은 노가다가 필요한 게임에 비해서는 매우 합리적이고 유용한 것 같습니다. 2. 단점 : 주인공의 매력도 ↓ \"과체중 개코 뮤턴트\" ? 이미지출처: https://share.google/tJGETzsuLcxp2fy0P... ",
-      "link": "https://blog.naver.com/beckhamsbend/224497049054",
-      "source": "블로그",
-      "author": "게초보 하르방의 게임서재_Game Novice Study KR",
-      "date": "20261129",
-      "thumb": null
-    },
-    {
-      "title": "RPG 게임 순위 온라인 PC 모바일 11월, 여러 집계에 함께 든 작품",
-      "summary": "스팀에서는 붉은사막과 사이버펑크 2077, 발더스 게이트 3가 주간 판매와 실시간 판매, 동시 접속 세 순위에 모두 올랐습니다. 안녕하세요, 게임 인플루언서 나키입니다. RPG 게임 순위는 PC방 시간으로... ",
-      "link": "https://blog.naver.com/naakey/224496749843",
-      "source": "블로그",
-      "author": "게임 칼럼니스트 나키",
-      "date": "20261129",
-      "thumb": null
-    },
-    {
-      "title": "PC방 순위 10년 비교 2016 vs 2026｜한국 게임 신작이 안 보이는 진짜 이....",
-      "summary": "흥행작 붉은사막(2026): 펄어비스의 오픈월드 신작 문제는 이런 시도가 PC 온라인 시장, 특히 국산 MMORPG에서는 거의 보이지 않는다는 점입니다. 진짜 질문은 \"왜 신작이 없나\"가 아니라 \"왜 PC 온라인... ",
-      "link": "https://blog.naver.com/wapboy/224496835879",
-      "source": "블로그",
-      "author": "게임하는 포티",
-      "date": "20261129",
       "thumb": null
     },
     {
@@ -328,13 +328,13 @@
       "thumb": null
     },
     {
-      "title": "붉은사막 전설 무기 종결 양손검, 활 입수 방법 공략",
-      "summary": "이번 토픽은 붉은사막 전설 무기 종결 양손검과 활 입수 방법 공략입니다. 자세한 내용이 궁금하신 분은 '블로그에서 더보기'를 눌러 확인해 주세요.",
-      "link": "https://in.naver.com/hoyagame/topic/972330898196864",
+      "title": "[붉은사막 공략 EX] 최고난도 보스 원한다면, ‘압도적인 존재’에 도전하자",
+      "summary": "‘붉은사막’의 세상이 열렸다. 이제부터 파이웰 대륙에서의 삶을 살아갈 많은 이들을 위해, 게임에 보다 손쉽게 적응할 수 있는 가이드를 준비했다. 지난 이야기를 통",
+      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=302959",
       "source": "웹문서",
       "author": null,
       "date": null,
-      "thumb": "https://influencer-phinf.pstatic.net/MjAyNjA3MTBfNDcg/MDAxNzgzNjg1ODg0MTQ1.7GkYXGspQjBZI_CkSCJr9RSV3JrWbdDn_I9_QDpK2vwg.6NtB3CThsGt_OGTF9LN5EbIBfPvoTWfxcTrFLHkWabAg.PNG/a65b.png?type=w700"
+      "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302959_305110_428.jpg"
     },
     {
       "title": "붉은사막 NPC 석상 건물 퍼즐 완벽 공략 가이드",
@@ -355,15 +355,6 @@
       "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302738_304712_177.png"
     },
     {
-      "title": "[붉은사막 공략 EX] 최고난도 보스 원한다면, ‘압도적인 존재’에 도전하자",
-      "summary": "‘붉은사막’의 세상이 열렸다. 이제부터 파이웰 대륙에서의 삶을 살아갈 많은 이들을 위해, 게임에 보다 손쉽게 적응할 수 있는 가이드를 준비했다. 지난 이야기를 통",
-      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=302959",
-      "source": "웹문서",
-      "author": null,
-      "date": null,
-      "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302959_305110_428.jpg"
-    },
-    {
       "title": "붉은사막 도약의 탑 하늘길 작동시키기, 킬덴 항아리 퍼즐 공략",
       "summary": "붉은사막 도약의 탑, 하늘길 작동시키기, 킬덴항아리 퍼즐 공략 모음입니다. 자세한 공략이 궁금하신 분은 '블로그에서 더보기'를 누르면 확인할 수 있습니다.",
       "link": "https://in.naver.com/hoyagame/topic/948692258707648",
@@ -371,6 +362,15 @@
       "author": null,
       "date": null,
       "thumb": "https://influencer-phinf.pstatic.net/MjAyNjA1MDVfNTkg/MDAxNzc3OTE0OTU2MTk0.4P8UgxMJpv1vMrGuLoJE6HbKp1aCd-dUIcyys1pZ3Sog.FyTz5RjeYVdMjXDHTE1At2bxljTCQwYJWemq368r5_Mg.PNG/fab2.png?type=w700"
+    },
+    {
+      "title": "붉은사막 전설 무기 종결 양손검, 활 입수 방법 공략",
+      "summary": "이번 토픽은 붉은사막 전설 무기 종결 양손검과 활 입수 방법 공략입니다. 자세한 내용이 궁금하신 분은 '블로그에서 더보기'를 눌러 확인해 주세요.",
+      "link": "https://in.naver.com/hoyagame/topic/972330898196864",
+      "source": "웹문서",
+      "author": null,
+      "date": null,
+      "thumb": "https://influencer-phinf.pstatic.net/MjAyNjA3MTBfNDcg/MDAxNzgzNjg1ODg0MTQ1.7GkYXGspQjBZI_CkSCJr9RSV3JrWbdDn_I9_QDpK2vwg.6NtB3CThsGt_OGTF9LN5EbIBfPvoTWfxcTrFLHkWabAg.PNG/a65b.png?type=w700"
     },
     {
       "title": "[붉은사막 공략 ⑤] 담금질은 신중하게, ‘금속 재질’과 ‘어비스 기어’의 중....",
@@ -382,22 +382,13 @@
       "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302691_304617_3042.png"
     },
     {
-      "title": "붉은사막 엔딩까지 사용 가능한 무기 및 장비 추천",
-      "summary": "붉은사막에서 한번 얻으면 엔딩까지 쭉 이어서 플레이 할 수 있는 장비 및 무기를 추천합니다. 아이템을 얻기 까지는 먼 여행을 떠나야 하지만, 전투없이 얻을수 있는 아이템들이라 강력 추천합니다.",
-      "link": "https://in.naver.com/2k1y4/topic/947108879046880",
+      "title": "2026-08-30",
+      "summary": "붉은사막 Enhanced 업데이트에서는 클리프 전용 신규 스킬 8종과 새로운 기술 습득 재화인 아비스 결속이 추가되었습니다. 신규 스킬은 완전히 별개의 기술이라기보다 기존 기술을 강화하거나 새로운 기능을 더하는 방식....",
+      "link": "https://www.oslink.io/kr/blog/guide/crimson-desert-enhanced-new-skill-guide.html",
       "source": "웹문서",
       "author": null,
       "date": null,
-      "thumb": "https://influencer-phinf.pstatic.net/MjAyNjA0MzBfMTU1/MDAxNzc3NTI4NDUwNjgw.ObNFyPMnHIsqSxifm3t53hLXDXYxUsHhZNTFr4outB8g.rP4PzFyAaptIvDUiSd3joTe5bl3-W7j26cGdSTr_1pIg.PNG/9113.png?type=w700"
-    },
-    {
-      "title": "[붉은사막 공략 EX] 3분에 600실버 벌기?! ‘붉은 사막’, 도박 콘텐츠 속임수 적....",
-      "summary": "‘붉은 사막’은 계속해서 돈을 쓸 장소가 많아 항상 돈이 부족한 편이다. 무기 소켓을 확장하고 음식을 사고 먹기를 반복하다 보면 이내 통장이 빈털털이가 되기 십상",
-      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=303149",
-      "source": "웹문서",
-      "author": null,
-      "date": null,
-      "thumb": "https://cdn.khgames.co.kr/news/photo/202604/303149_305462_4843.jpg"
+      "thumb": "https://hwres.oslink.io/rcmnq/gw/gwcard/bFa4hZ-1788099525744.webp"
     },
     {
       "title": "[붉은사막 공략 ⑩] 스팀펑크까지 즐긴다, ‘쿠쿠새 무쇠솥’ 활용법",
@@ -409,13 +400,22 @@
       "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302865_304910_424.png"
     },
     {
-      "title": "붉은사막 초보 시작 공략 | 초반 육성 + 장비·스킬 한 번에 이해하기",
-      "summary": "붉은사막 초보 공략으로, 메인 스토리 중심 진행과 장비 강화, 자원 수급, 이동 팁까지 초반에 필요한 내용을 한 번에 정리했다.",
-      "link": "https://www.oslink.io/kr/blog/guide/crimson-desert-beginner-guide.html",
+      "title": "[붉은사막 공략 EX] 3분에 600실버 벌기?! ‘붉은 사막’, 도박 콘텐츠 속임수 적....",
+      "summary": "‘붉은 사막’은 계속해서 돈을 쓸 장소가 많아 항상 돈이 부족한 편이다. 무기 소켓을 확장하고 음식을 사고 먹기를 반복하다 보면 이내 통장이 빈털털이가 되기 십상",
+      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=303149",
       "source": "웹문서",
       "author": null,
       "date": null,
-      "thumb": "https://hwres.oslink.io/rcmnq/gw/gwcard/KnFPKw-1774677034845.webp"
+      "thumb": "https://cdn.khgames.co.kr/news/photo/202604/303149_305462_4843.jpg"
+    },
+    {
+      "title": "붉은사막 인터랙티브 지도: 완전 공략 가이드",
+      "summary": "저희의 '붉은사막' 인터랙티브 지도를 사용하여 34개의 모든 도전 과제와 빠른 이동 지점을 추적해 보세요. 2026년 PC 정식 출시 버전에서 검증되었습니다. 상세 가이드가 포함되어 있습니다.",
+      "link": "https://www.xmodhub.com/info/ko/blog/ko-crimson-desert-interactive-map/",
+      "source": "웹문서",
+      "author": null,
+      "date": null,
+      "thumb": "https://www.xmodhub.com/info/wp-content/uploads/2026/03/game-blog-crimson-desert-interactive-map_-complete-guide-1-1-300x171.webp"
     },
     {
       "title": "[붉은사막 공략 ④] 모험 파트너 ‘전설 말’, 최고 속도 ‘로일러’를 얻어보....",
@@ -425,6 +425,24 @@
       "author": null,
       "date": null,
       "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302646_304508_4549.png"
+    },
+    {
+      "title": "2026-03-28",
+      "summary": "붉은사막 초보 공략으로, 메인 스토리 중심 진행과 장비 강화, 자원 수급, 이동 팁까지 초반에 필요한 내용을 한 번에 정리했다.",
+      "link": "https://www.oslink.io/kr/blog/guide/crimson-desert-beginner-guide.html",
+      "source": "웹문서",
+      "author": null,
+      "date": null,
+      "thumb": "https://hwres.oslink.io/rcmnq/gw/gwcard/KnFPKw-1774677034845.webp"
+    },
+    {
+      "title": "붉은사막 엔딩까지 사용 가능한 무기 및 장비 추천",
+      "summary": "붉은사막에서 한번 얻으면 엔딩까지 쭉 이어서 플레이 할 수 있는 장비 및 무기를 추천합니다. 아이템을 얻기 까지는 먼 여행을 떠나야 하지만, 전투없이 얻을수 있는 아이템들이라 강력 추천합니다.",
+      "link": "https://in.naver.com/2k1y4/topic/947108879046880",
+      "source": "웹문서",
+      "author": null,
+      "date": null,
+      "thumb": "https://influencer-phinf.pstatic.net/MjAyNjA0MzBfMTU1/MDAxNzc3NTI4NDUwNjgw.ObNFyPMnHIsqSxifm3t53hLXDXYxUsHhZNTFr4outB8g.rP4PzFyAaptIvDUiSd3joTe5bl3-W7j26cGdSTr_1pIg.PNG/9113.png?type=w700"
     },
     {
       "title": "[붉은사막 공략 ⑪] 성장의 끝을 향해, ‘어비스 동력핵’ 수집과 활용",
@@ -445,15 +463,6 @@
       "thumb": "https://influencer-phinf.pstatic.net/MjAyNjAzMjhfMjk4/MDAxNzc0NjM1NTE3NzE4.qR3Wpumyp7Zcv_Ld84Hz0gadybusQbb_rPt1I6W5I2Eg.Fhi2Y09_bpDMGPCyJyrZbuPi1ygVjMpPfSi2D1oQu5Ug.PNG/75a2.png?type=w700"
     },
     {
-      "title": "붉은사막 Enhanced 신규 스킬 8종 공략",
-      "summary": "붉은사막 Enhanced 업데이트에서는 클리프 전용 신규 스킬 8종과 새로운 기술 습득 재화인 아비스 결속이 추가되었습니다. 신규 스킬은 완전히 별개의 기술이라기보다 기존 기술을 강화하거나 새로운 기능을 더하는 방식....",
-      "link": "https://www.oslink.io/kr/blog/guide/crimson-desert-enhanced-new-skill-guide.html",
-      "source": "웹문서",
-      "author": null,
-      "date": null,
-      "thumb": "https://hwres.oslink.io/rcmnq/gw/gwcard/bFa4hZ-1788099525744.webp"
-    },
-    {
       "title": "[붉은사막 공략 ①] 성장의 기초, 시작은 ‘기초 체력’부터",
       "summary": "‘붉은사막’의 세상이 열렸다. 이제부터 파이웰 대륙에서의 삶을 살아갈 많은 이들을 위해, 게임에 보다 손쉽게 적응할 수 있는 가이드를 준비했다. 성장부터 파밍,",
       "link": "https://www.khgames.co.kr/news/articleView.html?idxno=302568",
@@ -461,6 +470,15 @@
       "author": null,
       "date": null,
       "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302568_304367_5654.png"
+    },
+    {
+      "title": "2026-03-28",
+      "summary": "붉은사막 BOSS 공략으로, 사슴왕 사이고드부터 헥세 마리까지 주요 BOSS 6종의 공략과 패턴, 장비 및 스킬 활용, 클리어 팁을 정리했다.",
+      "link": "https://www.oslink.io/kr/blog/guide/crimson-desert-boss-guide.html",
+      "source": "웹문서",
+      "author": null,
+      "date": null,
+      "thumb": "https://hwres.oslink.io/rcmnq/gw/gwcard/brjKxd-1774673915779.webp"
     },
     {
       "title": "[붉은사막] 벼락·빙결 원소 강화, 어비스 퍼즐 이렇게 공략하세요",
@@ -472,24 +490,6 @@
       "thumb": "https://cdn.gametoc.co.kr/news/photo/202603/107314_315514_4942.png"
     },
     {
-      "title": "붉은사막 마이너 갤러리 - 커뮤니티 포털 디시인사이드",
-      "summary": "펄어비스가 제작한 오픈월드 액션 어드벤쳐게임 붉은사막에 대한 이야기를 나누는 곳입니다. - 붉은사막 갤러리에 다양한 이야기를 남겨주세요.",
-      "link": "https://gall.dcinside.com/mgallery/board/lists/?id=reddesert",
-      "source": "웹문서",
-      "author": null,
-      "date": null,
-      "thumb": "https://dcimg2.dcinside.co.kr/viewimage.php?id=3fb8d422e0c13db47a&no=63f39f2fe8d577a26fabd7e64e846b308aed47c7c1ee6fee244e529041a0c44ac89a7bd582a49366f0f83b868ae8b747feee383fe119243c78f768007c7a3b5d1f95d212323b50"
-    },
-    {
-      "title": "붉은사막 인터랙티브 지도: 완전 공략 가이드",
-      "summary": "저희의 '붉은사막' 인터랙티브 지도를 사용하여 34개의 모든 도전 과제와 빠른 이동 지점을 추적해 보세요. 2026년 PC 정식 출시 버전에서 검증되었습니다. 상세 가이드가 포함되어 있습니다.",
-      "link": "https://www.xmodhub.com/info/ko/blog/ko-crimson-desert-interactive-map/",
-      "source": "웹문서",
-      "author": null,
-      "date": null,
-      "thumb": "https://www.xmodhub.com/info/wp-content/uploads/2026/03/game-blog-crimson-desert-interactive-map_-complete-guide-1-1-300x171.webp"
-    },
-    {
       "title": "[붉은사막 공략 ③] 본격적인 모험의 시간, ‘용병단’ 재건 필수",
       "summary": "‘붉은사막’의 세상이 열렸다. 이제부터 파이웰 대륙에서의 삶을 살아갈 많은 이들을 위해, 게임에 보다 손쉽게 적응할 수 있는 가이드를 준비했다. 성장부터 파밍,",
       "link": "https://www.khgames.co.kr/news/articleView.html?idxno=302635",
@@ -499,31 +499,13 @@
       "thumb": "https://cdn.khgames.co.kr/news/photo/202603/302635_304478_550.png"
     },
     {
-      "title": "붉은사막 인벤 팁과 노하우 게시판 - 붉은사막 인벤",
-      "summary": "붉은사막 인벤, 최신 정보, 메인 스토리 공략, 서브 퀘스트, 고대 유적 퍼즐, 도전 과제, 팁과 노하우, 커뮤니티",
-      "link": "https://www.inven.co.kr/board/crimson/6511",
+      "title": "붉은사막 마이너 갤러리 - 커뮤니티 포털 디시인사이드",
+      "summary": "펄어비스가 제작한 오픈월드 액션 어드벤쳐게임 붉은사막에 대한 이야기를 나누는 곳입니다. - 붉은사막 갤러리에 다양한 이야기를 남겨주세요.",
+      "link": "https://gall.dcinside.com/mgallery/board/lists/?id=reddesert",
       "source": "웹문서",
       "author": null,
       "date": null,
-      "thumb": null
-    },
-    {
-      "title": "붉은사막 6대 BOSS 공략 | BOSS 공략, 스킬 조합 및 클리어 팁",
-      "summary": "붉은사막 BOSS 공략으로, 사슴왕 사이고드부터 헥세 마리까지 주요 BOSS 6종의 공략과 패턴, 장비 및 스킬 활용, 클리어 팁을 정리했다.",
-      "link": "https://www.oslink.io/kr/blog/guide/crimson-desert-boss-guide.html",
-      "source": "웹문서",
-      "author": null,
-      "date": null,
-      "thumb": "https://hwres.oslink.io/rcmnq/gw/gwcard/brjKxd-1774673915779.webp"
-    },
-    {
-      "title": "붉은사막 공략 및 팁 정리",
-      "summary": "이 글은 붉은사막 (Crimson Desert) 공략 및 팁에 대해 정리하고 있습니다. 붉은 사막의 메인 의뢰(메인 퀘스트), 세력 의뢰, 각종 유니크 장비와 수집품들의 위치, 그외 게임플레이에 도움이 될만한 각종 팁들을 한곳에 모아 ....",
-      "link": "https://nspxgame.com/crimson-desert/41860/",
-      "source": "웹문서",
-      "author": null,
-      "date": null,
-      "thumb": "https://nspxgame.com/wp-content/uploads/2026/04/2026-04-12_Vp5zdZvdFfkGgcThjm.jpg"
+      "thumb": "https://dcimg2.dcinside.co.kr/viewimage.php?id=3fb8d422e0c13db47a&no=63f39f2fe8d577a26fabd7e64e846b308aed47c7c1ee6fee244e529041a0c44ac89a7bd582a49366f0f83b868ae8b747feee383fe119243c78f768007c7a3b5d1f95d212323b50"
     },
     {
       "title": "붉은사막 인벤 자유 게시판 - 붉은사막 인벤",
@@ -535,13 +517,31 @@
       "thumb": null
     },
     {
-      "title": "붉은사막 고급 육성 공략 | 스킬, 세팅 및 빠른 성장 루트",
-      "summary": "붉은사막 고급 육성 공략으로, 스킬 육성, 무기 세팅과 강화, 자원 관리, 사냥 효율이 좋은 지역까지 핵심 내용을 정리했다.",
-      "link": "https://www.oslink.io/kr/blog/guide/crimson-desert-leveling-guide.html",
+      "title": "붉은사막 공략 및 팁 정리",
+      "summary": "이 글은 붉은사막 (Crimson Desert) 공략 및 팁에 대해 정리하고 있습니다. 붉은 사막의 메인 의뢰(메인 퀘스트), 세력 의뢰, 각종 유니크 장비와 수집품들의 위치, 그외 게임플레이에 도움이 될만한 각종 팁들을 한곳에 모아 ....",
+      "link": "https://nspxgame.com/crimson-desert/41860/",
       "source": "웹문서",
       "author": null,
       "date": null,
-      "thumb": "https://hwres.oslink.io/rcmnq/gw/gwcard/BmJrpA-1774676183833.webp"
+      "thumb": "https://nspxgame.com/wp-content/uploads/2026/04/2026-04-12_Vp5zdZvdFfkGgcThjm.jpg"
+    },
+    {
+      "title": "붉은사막 인벤 팁과 노하우 게시판 - 붉은사막 인벤",
+      "summary": "붉은사막 인벤, 최신 정보, 메인 스토리 공략, 서브 퀘스트, 고대 유적 퍼즐, 도전 과제, 팁과 노하우, 커뮤니티",
+      "link": "https://www.inven.co.kr/board/crimson/6511",
+      "source": "웹문서",
+      "author": null,
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "붉은사막 초반 라이언크레스트, 블루몬트 저택 털기",
+      "summary": "붉은사막 초반 라이언크레스트, 블루몬트 저택 터는 방법입니다. 초반에 절도, 훔치기를 통해서 장비나 금괴 등을 얻을 수 있는 방법입니다. 퍼즐 해결 방법도 포함했습니다.",
+      "link": "https://in.naver.com/midday/topic/976719048116768",
+      "source": "웹문서",
+      "author": null,
+      "date": null,
+      "thumb": "https://influencer-phinf.pstatic.net/MjAyNjA3MjNfMTg5/MDAxNzg0NzU3NTk3Njkx.ui6YIIp_sGxPsufpjGzwF5ysi-14f7y1R9ls35qu_20g.xS-Bq0OGiNjKQwSxKHKXJTFXIHZSeKE657BLKzx070Ig.PNG/6231.png?type=w700"
     },
     {
       "title": "경제유편 22 《經濟類編 卷二十二》 (臣類三: 功臣 — 居功 — 訟功 — 전문 ....",
@@ -549,42 +549,6 @@
       "link": "https://cafe.naver.com/nakmin733212/13799",
       "source": "카페",
       "author": "장달수의 한국학카페",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "산호 기둥 그늘 동굴",
-      "summary": "",
-      "link": "https://cafe.naver.com/afterplay/109",
-      "source": "카페",
-      "author": "퇴근후플레이",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "v1.5 업데이트 안내",
-      "summary": "■ 몬스터 고유 기술 추가 까마귀(금화 훔치기), 양(털 부풀리기), 따끔이(땅속 가시), 사막여우(모래 끼얹기)... 깊은 숲에는 체력을 15 회복하는 붉은열매가 열리는 붉은덤불이, 얼어붙은 숲에는 얼음 웅덩이 대신 체력을... ",
-      "link": "https://cafe.naver.com/tokkij/11",
-      "source": "카페",
-      "author": "포레스트 생존캠프",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "숨죽인 바위게 동굴 위치",
-      "summary": "",
-      "link": "https://cafe.naver.com/afterplay/107",
-      "source": "카페",
-      "author": "퇴근후플레이",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "재료 아이템들 - 스킬책, 무기, 왕국 건설, 길드 업그레이드 재료(예정)",
-      "summary": "붉은평원1~6, 200리모, 2%)암흑의 잔재 200(패왕무기,갑옷, 장갑SSS) 풍룡의 계곡1~9, 175리모,2%)바람의... (오브,벨트SSS) 사막1~6, 750, 2%) 대지의 힘의 파편d(오브,벨트SSS) 번개의 계곡1~6, 710, 2%) 번개의 힘의... ",
-      "link": "https://cafe.naver.com/madae93/28779",
-      "source": "카페",
-      "author": "신마법의대륙 공식카페",
       "date": null,
       "thumb": null
     },
@@ -603,33 +567,6 @@
       "link": "https://cafe.naver.com/nakmin733212/13600",
       "source": "카페",
       "author": "장달수의 한국학카페",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "사티로스, 라자누이 섬 동굴",
-      "summary": "",
-      "link": "https://cafe.naver.com/afterplay/106",
-      "source": "카페",
-      "author": "퇴근후플레이",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "4.0 모든 테섭 내용 (고봉밥 글자수임)",
-      "summary": "❗❗유출에 관한 정보를 게시글로 작성할 땐 유출 말머리+미리보기 방지 달아야 합니다❗❗ ❗❗댓글로 유출 정보 작성 금지입니다❗❗ 사진은 따로 올리겠음 일단 글자로된 내용만 올림 GPT 번역 도움받음 이벤트 관련... ",
-      "link": "https://cafe.naver.com/bithumbglobal/4530",
-      "source": "카페",
-      "author": "명조 워더링 웨이브 대표 공략 게임 카페 [명공카] 모바일",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "은빛 물결 양손검",
-      "summary": "룩이 그럭저럭 괜찮아 보여서 웅카 줬네요 위치",
-      "link": "https://cafe.naver.com/afterplay/105",
-      "source": "카페",
-      "author": "퇴근후플레이",
       "date": null,
       "thumb": null
     },
@@ -661,47 +598,11 @@
       "thumb": null
     },
     {
-      "title": "인연의 반지",
-      "summary": "남자 후리고 다니라는...? 위치는 이미 다들 아시겠지만 혹시 몰라서",
-      "link": "https://cafe.naver.com/afterplay/103",
-      "source": "카페",
-      "author": "퇴근후플레이",
-      "date": null,
-      "thumb": null
-    },
-    {
       "title": "포르투칼과 인도 제4편 (하-4/4) 오만 이맘국이 아라비아와 스와힐리 해변에....",
       "summary": "A. R. DISNEY의 [A History of Portugal and the Portuguese Empire From Beginnings to 1807 Volume 2: The Portuguese Empire] 중 스와힐리 해안의 상실The Loss of the Swahili Coast 17세기 중엽 동아프리카 해안에 대한 포르투갈의 이해관계는 여전히... ",
       "link": "https://cafe.naver.com/booheong/239809",
       "source": "카페",
       "author": "【부흥】네이버 대표 역사 카페",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "카르카노 섬 근처 수중동굴 6개 위치",
-      "summary": "",
-      "link": "https://cafe.naver.com/afterplay/102",
-      "source": "카페",
-      "author": "퇴근후플레이",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "유령선 돚위치",
-      "summary": "",
-      "link": "https://cafe.naver.com/afterplay/101",
-      "source": "카페",
-      "author": "퇴근후플레이",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "오랜만에 스듀를 켰어요",
-      "summary": "요즘 현생이 바빠서 게임자체를 못하게 되었어요 붉은사막도 위쳐3도 다 컴퓨터에 깔려 있지만....뭔가 퇴근하고 그 긴 게임들을 할 체력이 안되서 게임을 좀 놓고 있다 오늘 힐링할려고 스듀를 켰네요 역시 스듀만한... ",
-      "link": "https://cafe.naver.com/starvall/535203",
-      "source": "카페",
-      "author": "스타듀밸리 한국 커뮤니티",
       "date": null,
       "thumb": null
     },
@@ -715,38 +616,11 @@
       "thumb": null
     },
     {
-      "title": "안녕하세요",
-      "summary": "붉은사막에서 가장 기대되는 콘텐츠는 무엇인가요? (예: 찰진 액션과 보스전 / 끝없는 탐험 / 장비 파밍과... 방대한 붉은사막의 타험을 하는 용사입니다. 뀨 [필독] '신입 용병' 자동 등업 안내 본 가입인사 게시판에... ",
-      "link": "https://cafe.naver.com/pywel/613",
-      "source": "카페",
-      "author": "붉은사막 팬카페",
-      "date": null,
-      "thumb": null
-    },
-    {
       "title": "2026년 11월 26일 (목) 장 전 뉴스",
       "summary": "이번 협약을 계기로 남미 방산 시장 공략을 넓힐 방침이다. 게임대상 사상 첫 8관왕 오른 ‘붉은사막’… 자체 개발 엔진으로 만들... — https://n.news.naver.com/mnews/article/023/0004011759?sid=105 붉은사막이... ",
       "link": "https://cafe.naver.com/diskcc1/125817",
       "source": "카페",
       "author": "주식단테 [주식단테사단]",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "마법고 올상자 최적화 루트",
-      "summary": "각 컬러가 나타내는 것 npc 말걸기 선택지 [ 던전 ] 하얀 균열 붉은 균열 푸른 균열 무지개 균열 룬 아이템 *비밀통로 or 숨겨져있음 ~정규루트가 아닌 곳을 바람을 사용하여 넘어감 +정규루트가 아닌 곳을 빛을... ",
-      "link": "https://cafe.naver.com/onimobile/17590435",
-      "source": "카페",
-      "author": "좀비 고등학교 모바일",
-      "date": null,
-      "thumb": null
-    },
-    {
-      "title": "가입인사 드려요 ㅎㅎ",
-      "summary": "가입했습니다 ㅎㅎ 반가워요",
-      "link": "https://cafe.naver.com/reddeserhub/305",
-      "source": "카페",
-      "author": "붉은사막 정보공략",
       "date": null,
       "thumb": null
     },
@@ -778,15 +652,6 @@
       "thumb": null
     },
     {
-      "title": "대왕 불가사리 지도 위치",
-      "summary": "",
-      "link": "https://cafe.naver.com/afterplay/98",
-      "source": "카페",
-      "author": "퇴근후플레이",
-      "date": null,
-      "thumb": null
-    },
-    {
       "title": "베가스 하드번들을 곁들인 평화와 힐링농장 3년차 봄 24-28일 -!",
       "summary": "(한 번 파혼해서 그른가,,,) 얘 스토리가 은근 전 맘에들어서 공략하려구요 (아무렴요;;; 하세요 해) 그나저나... 하,,,, 아줌마 다됐어요 아재개그가 재밌다니 ㅠ_ㅠ 어라 유물상자 바꾸러 가려고 사막가려는데 ;; 오히려... ",
       "link": "https://cafe.naver.com/starvall/535030",
@@ -805,11 +670,146 @@
       "thumb": null
     },
     {
-      "title": "[마법고-챕터3.2] 내가 한번에 보려고 만든 마법고 스피드런(시험 재료, 엘리....",
-      "summary": "(4/16) -> 사막 오아시스 나무 뒤쪽 균열 - 어둠의 탑 입구 120평 돌멩이 하우스에서 저주받은 브로치(1/15) 호텔 루나빗에서 저주받은 브로치(2/15) -> [거짓의 복도 중앙에서 아래쪽] 어둠학파 가는 길 [처음 갈때만] 아 오 오... ",
-      "link": "https://cafe.naver.com/onimobile/17584887",
+      "title": "御製開國方略序 (어제개국방략서)",
+      "summary": "그러나 원나라는 북쪽 사막(北漠)에서 일어났고 우리 대청은 동해(東海)에서 일어났으니 중국과는 본래... 왕업이 일어난 비롯함을 말하자면, 장백산의 붉은 열매(朱果)는 대개 간적(簡狄)이 제비알(玄鳥)을 삼킨 일이나 강원... ",
+      "link": "https://cafe.naver.com/nakmin733212/13047",
       "source": "카페",
-      "author": "좀비 고등학교 모바일",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "고금사문유취유집 권 11 부사부유(府司部遺)독부(督府)",
+      "summary": "고금사문유취유집 권 11 원(元) 부대용(富大용) 찬 부사부유(府司部遺) 독부(督府) 〈이 아래 외집 선위사 뒤에 보충함〉 역대연혁(歷代沿革) 후한 건무 초에 사방을 정벌하며 임시로 독군어사를 두었다가 일이 끝나면 곧바로... ",
+      "link": "https://cafe.naver.com/nakmin733212/13041",
+      "source": "카페",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "고금사문유취유집 권10 전사부유(殿司部遺) 총삼아(總三衙)",
+      "summary": "고금사문유취유집 권10 원(元) 부대용(富大용) 찬 전사부유(殿司部遺) 총삼아(總三衙) 역대연혁(歷代沿革) 삼아는 곧바로 한나라 남군이다. 송나라는 오대 제도를 따라 시위친병과 전전 두 사가 있으니 대저 시위친군은... ",
+      "link": "https://cafe.naver.com/nakmin733212/13040",
+      "source": "카페",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "고금사문유취유집 권 9 절사부유(節使部遺)승선사(承宣使)",
+      "summary": "고금사문유취유집 권9 원(元) 부대용(富大용) 찬 절사부유(節使部遺) 승선사(承宣使) 〈이 아래 외집 방어사 뒤에 보충함〉 역대연혁(歷代沿革) 당나라 중세 이래로 절도사가 왕왕 스스로 장교와 아리를 가려 뽑아 일컬어... ",
+      "link": "https://cafe.naver.com/nakmin733212/13039",
+      "source": "카페",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "2026년 11월 20일 15시 증권사 리서치 추가 요약",
+      "summary": "하나증권 | [김경환의 China Weekly] 2027년 빈집 공략 : 중국 소비주 반전 7부 능선 표지 2026-11-23... GTA6 평가와 붉은사막 게임대상 수상을 기사로 소개하지만 기사 원문은 독립 대조하지 않았다. 단일... ",
+      "link": "https://cafe.naver.com/sreports/31104",
+      "source": "카페",
+      "author": "마켓워치",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "고금사문유취신집 권 6 도성부(都省部)좌우승상(左右丞相)",
+      "summary": "고금사문유취신집 권6 원(元) 부대용(富大用) 찬 도성부(都省部) 좌우승상(左右丞相) 역대연혁(歷代沿革) 황제가 육상을 얻어 천지가 다스려졌다. 요임금이 순으로 하여금 백규를 맡게 하였다. 순이 팔원과 팔개를 발탁하여... ",
+      "link": "https://cafe.naver.com/nakmin733212/12984",
+      "source": "카페",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "古今事文類聚 新集卷三 삼공부(三公部) 태위(太尉)",
+      "summary": "삼공부(三公部) 태위(太尉) 역대연혁(歷代沿革) 요임금 때 순임금께서 태위가 되셨다. 진나라는 금인과 자주색 수여요 무사 일을 맡았다. 한나라 혜제 육년에 태위 관직을 두셨고, 효문제 삼년에 두셨다가 칠년에 없애셨으며... ",
+      "link": "https://cafe.naver.com/nakmin733212/12981",
+      "source": "카페",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "던전슬래셔 보스 패턴 공략 모음집",
+      "summary": "https://youtube.com/playlist?list=PLaGue1Gkdcc0&si=pNt92l6Sdr8BUBEE 여태까지 보스 패턴 공략 한거... 니켈라 - (철혈의요새) - 크로노스 - (붉은태양의사막) - (고대도시그랑펠) - 묘지기 입니다 어흐어흐..♡",
+      "link": "https://cafe.naver.com/dungeonslasher/68535",
+      "source": "카페",
+      "author": "던전슬래셔 공식카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "《청패류초 23 (淸稗類鈔)》 전사류(戰事類) / 중영 아편전쟁",
+      "summary": "《청패류초 23 (淸稗類鈔)》 전사류(戰事類) 앞부분의 ‘태조패엽혁합달(太祖敗葉赫哈達)’부터 아편전쟁까지 태조께서 엽혁·합달을 무찌르시다 태조께서 고륵산 한 차례 전역에서 엽혁·합달 등을 격파하셨을 때, 그때... ",
+      "link": "https://cafe.naver.com/nakmin733212/12911",
+      "source": "카페",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "2026-11-19 뉴스 정리",
+      "summary": "미국 증시 요약 (2026.11.18 현지 | KST 2026.11.19) 1) ✅ 지수 요약 다우존스: 50,198.17 (-1.11%) S&P 500: 7,323.63 (-0.23% / 5거래일 연속 약세) 나스닥 종합: 24,429.88 (+0.42% / 4거래일 만에 반등) 필라델피아 반도체(PHLX Semi): +0.10... ",
+      "link": "https://cafe.naver.com/todaybigboss/6801",
+      "source": "카페",
+      "author": "오늘의 대장주?(T.B.B.)",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "2026년 11월 19일 목요일 아침뉴스 (주요신문 헤드라인)",
+      "summary": "시장 공략 등 다양한 경제 현안들이 나타나고 있습니다. • 현대카드와 JP모건의 AI 외환거래 자동화 협력과... • 펄어비스의 '붉은사막'이 대한민국 게임대상에서 8관왕을 차지하며 기록을 경신했고, 앤트로픽의 IPO 청약... ",
+      "link": "https://cafe.naver.com/learningone1/1647",
+      "source": "카페",
+      "author": "배움과 나눔 파트너 러닝원(기업교육 정보공유 카페)",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "역대급! 스팀 블랙 프라이데이 할인이 시작이라 AAA급 게임들 싹 다 할인 중.....",
+      "summary": "뛰어난 자유도(NPC 처분 및 다양한 공략 경로)로 유명합니다. 3. 용과 같이 7 & 8 세트팩 [02:27] 할인율... 4. 붉은 사막 [03:11] 할인율 / 가격: 20% 할인 / 63,840원 특징: 조작감 패치 이후 화려한 콤보 액션과 넓은 오픈월드... ",
+      "link": "https://cafe.naver.com/dowajo/1616957",
+      "source": "카페",
+      "author": "PC초보 컴퓨터 문제해결 카페-이젠 부르지말고 직접고치자!",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "(스포 없음) 출시초 30시간 + 패치 후 다시 달린 50시간 중간 소감",
+      "summary": "히든퀘 또는 장비 공략글을 볼때 선행 퀘나 특정 기술을 보유하고... 해본 붉은사막은 확실히 시간이 갈수록 '할 수 있는 것'들이 많아져서... 검은 사막도 3~4년 해보았지만 해양 컨텐츠를 조금 맛보았을 때 진짜 너무나... ",
+      "link": "https://cafe.naver.com/ps3friend/2358294",
+      "source": "카페",
+      "author": "PS5와 친구들 [PS/PS5/VR/PS5PRO/PRO/플스/플레이스테이션/프로]",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "밤씨에게 속아 와우 세계에 유기된 어느 한 남자의 슬픈 이야기,,,,",
+      "summary": "때는 바야흐로 밤씨가 하루 휴방을 선언하고 붉은사막 공략 보려고 거짓말했다는게 합리적으로 의심되는 약 두봉지를 털어 먹었다는 보고와 함께 2일 연장 휴방 하루전날이였지,,, 아주 야심차게 구독 3개월을 끊어와서... ",
+      "link": "https://cafe.naver.com/nightbreeze0706/551",
+      "source": "카페",
+      "author": "밤바람 공식 카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "[태평환우기 제195권] 선비 (鮮卑)",
+      "summary": "[태평환우기 제195권] 선비 (鮮卑) 선비는 역시 동호(東胡)의 한 갈래이다. 따로 선비산(鮮卑山)에 의지하여 살았기에 그로 인해 이름을 얻었으며, 지금은 유성군(柳郡) 경계에 있다. 한나라 초기에 역시 모돈(冒頓)에게... ",
+      "link": "https://cafe.naver.com/nakmin733212/12828",
+      "source": "카페",
+      "author": "장달수의 한국학카페",
+      "date": null,
+      "thumb": null
+    },
+    {
+      "title": "<붉은사막> +미지의 여정 DLC (2026/9/10~11/11)",
+      "summary": "게임 제목 붉은사막 장르 오픈월드 액션 어드벤처 플랫폼 PS5, XBOX, PC 테마 중세, 한국풍, 판타지, 마법... 게임 자체는 중세 판타지를 베이스로 한 '사막' 세계관에서 너무 중세에 매몰되지 않고 다양한 상상력이 결합되며... ",
+      "link": "https://cafe.naver.com/quabearstream/36",
+      "source": "카페",
+      "author": "쿠아곰의 치지직 카페",
       "date": null,
       "thumb": null
     }
