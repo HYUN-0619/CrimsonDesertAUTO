@@ -1,17 +1,27 @@
 {
   "query": "#붉은사막 shorts",
   "durationLimitSec": 180,
-  "updatedAt": "2026-12-04T20:29:33.926Z",
+  "updatedAt": "2026-12-05T06:45:12.008Z",
   "count": 150,
   "videos": [
+    {
+      "id": "9ygvTBVMCbU",
+      "title": "Which View Wins? | 어느 창이 제일 좋아요? | Crimson Desert 붉은사막",
+      "channel": "빈둥소",
+      "publishedAt": "2026-12-05T00:00:05Z",
+      "thumb": "https://i.ytimg.com/vi/9ygvTBVMCbU/hqdefault.jpg",
+      "views": 1208,
+      "likes": 5,
+      "durationSec": 27
+    },
     {
       "id": "z01p0vUEhYI",
       "title": "[붉은사막 DLC] 이쁘면 최고죠!  뭐 별거 있겠어요? | 데미안 양손무기 정보",
       "channel": "붉게물들다",
       "publishedAt": "2026-12-04T17:01:46Z",
       "thumb": "https://i.ytimg.com/vi/z01p0vUEhYI/hqdefault.jpg",
-      "views": 422,
-      "likes": 16,
+      "views": 5431,
+      "likes": 72,
       "durationSec": 59
     },
     {
@@ -20,8 +30,8 @@
       "channel": "NinDol",
       "publishedAt": "2026-12-04T14:19:17Z",
       "thumb": "https://i.ytimg.com/vi/O38ZVXD_iag/hqdefault.jpg",
-      "views": 1682,
-      "likes": 28,
+      "views": 5813,
+      "likes": 74,
       "durationSec": 31
     },
     {
@@ -30,7 +40,7 @@
       "channel": "껨다",
       "publishedAt": "2026-12-04T04:00:16Z",
       "thumb": "https://i.ytimg.com/vi/XBneITragAQ/hqdefault.jpg",
-      "views": 79,
+      "views": 94,
       "likes": 0,
       "durationSec": 25
     },
@@ -40,7 +50,7 @@
       "channel": "RoeRang",
       "publishedAt": "2026-12-03T15:30:24Z",
       "thumb": "https://i.ytimg.com/vi/tcqbze3KNIs/hqdefault.jpg",
-      "views": 567,
+      "views": 568,
       "likes": 0,
       "durationSec": 32
     },
@@ -50,8 +60,8 @@
       "channel": "빈둥소",
       "publishedAt": "2026-12-03T14:29:40Z",
       "thumb": "https://i.ytimg.com/vi/E2fQg-MEimo/hqdefault.jpg",
-      "views": 384,
-      "likes": 1,
+      "views": 388,
+      "likes": 2,
       "durationSec": 39
     },
     {
@@ -60,8 +70,8 @@
       "channel": "붉게물들다",
       "publishedAt": "2026-12-03T13:54:32Z",
       "thumb": "https://i.ytimg.com/vi/PXLcMUYCKXY/hqdefault.jpg",
-      "views": 9248,
-      "likes": 83,
+      "views": 9791,
+      "likes": 84,
       "durationSec": 59
     },
     {
@@ -70,7 +80,7 @@
       "channel": "으뜸대장",
       "publishedAt": "2026-12-03T12:28:52Z",
       "thumb": "https://i.ytimg.com/vi/PTSYbyiqGa4/hqdefault.jpg",
-      "views": 1282,
+      "views": 1286,
       "likes": 3,
       "durationSec": 52
     },
@@ -80,7 +90,7 @@
       "channel": "으뜸대장",
       "publishedAt": "2026-12-03T12:27:14Z",
       "thumb": "https://i.ytimg.com/vi/m_eRwvZOSwM/hqdefault.jpg",
-      "views": 1467,
+      "views": 1499,
       "likes": 3,
       "durationSec": 45
     },
@@ -90,7 +100,7 @@
       "channel": "밍쿠",
       "publishedAt": "2026-12-03T07:43:57Z",
       "thumb": "https://i.ytimg.com/vi/iUaZD-HnqfA/hqdefault.jpg",
-      "views": 1600,
+      "views": 1662,
       "likes": 10,
       "durationSec": 66
     },
@@ -100,7 +110,7 @@
       "channel": "RoeRang",
       "publishedAt": "2026-12-03T03:30:25Z",
       "thumb": "https://i.ytimg.com/vi/xCa2_ntWheM/hqdefault.jpg",
-      "views": 84,
+      "views": 85,
       "likes": 0,
       "durationSec": 97
     },
@@ -120,8 +130,8 @@
       "channel": "붉게물들다",
       "publishedAt": "2026-12-02T09:58:31Z",
       "thumb": "https://i.ytimg.com/vi/mm_eeP_Q5cM/hqdefault.jpg",
-      "views": 955,
-      "likes": 26,
+      "views": 1008,
+      "likes": 27,
       "durationSec": 53
     },
     {
@@ -130,8 +140,8 @@
       "channel": "붉게물들다",
       "publishedAt": "2026-12-01T14:40:40Z",
       "thumb": "https://i.ytimg.com/vi/vgBpe6fs52M/hqdefault.jpg",
-      "views": 6781,
-      "likes": 100,
+      "views": 7210,
+      "likes": 106,
       "durationSec": 56
     },
     {
@@ -140,9 +150,29 @@
       "channel": "한대표",
       "publishedAt": "2026-12-01T10:35:55Z",
       "thumb": "https://i.ytimg.com/vi/aURE1KEsMD8/hqdefault.jpg",
-      "views": 6593,
-      "likes": 197,
+      "views": 7607,
+      "likes": 224,
       "durationSec": 75
+    },
+    {
+      "id": "CRKKigM46r4",
+      "title": "[붉은사막 DLC] Blue Gem Ring | 푸른 보석 반지 위치",
+      "channel": "붉게물들다",
+      "publishedAt": "2026-11-29T12:57:23Z",
+      "thumb": "https://i.ytimg.com/vi/CRKKigM46r4/hqdefault.jpg",
+      "views": 3160,
+      "likes": 45,
+      "durationSec": 58
+    },
+    {
+      "id": "jkFtnRrl39E",
+      "title": "[붉은사막 DLC] 데미안 창 - \"심연의 독니(투헨)\" 위치 정보 | 데미안 양손무기",
+      "channel": "붉게물들다",
+      "publishedAt": "2026-11-29T02:12:29Z",
+      "thumb": "https://i.ytimg.com/vi/jkFtnRrl39E/hqdefault.jpg",
+      "views": 4357,
+      "likes": 62,
+      "durationSec": 53
     },
     {
       "id": "Rrij3NQ8fe0",
@@ -155,12 +185,22 @@
       "durationSec": 28
     },
     {
+      "id": "aP4Vzsj-0Nk",
+      "title": "[보스전] 만월의 사신 등장 씬 #게임 #붉은사막 #shorts #game",
+      "channel": "WON",
+      "publishedAt": "2026-11-28T15:00:15Z",
+      "thumb": "https://i.ytimg.com/vi/aP4Vzsj-0Nk/hqdefault.jpg",
+      "views": 83,
+      "likes": 0,
+      "durationSec": 24
+    },
+    {
       "id": "T6hHN3dsJKc",
       "title": "심해의 구속자 레이피어 위치 | Deepsea Binder Rapier #Shorts #붉은사막 #미지의여정 #crimsondesertgameplay",
       "channel": "도파민박스",
       "publishedAt": "2026-11-27T16:57:42Z",
       "thumb": "https://i.ytimg.com/vi/T6hHN3dsJKc/hqdefault.jpg",
-      "views": 1187,
+      "views": 1214,
       "likes": 7,
       "durationSec": 55
     },
@@ -170,7 +210,7 @@
       "channel": "도파민박스",
       "publishedAt": "2026-11-27T16:56:35Z",
       "thumb": "https://i.ytimg.com/vi/xAvdySYWwNw/hqdefault.jpg",
-      "views": 1094,
+      "views": 1095,
       "likes": 4,
       "durationSec": 37
     },
@@ -180,7 +220,7 @@
       "channel": "WON",
       "publishedAt": "2026-11-27T15:00:17Z",
       "thumb": "https://i.ytimg.com/vi/mxkuj4_xzdM/hqdefault.jpg",
-      "views": 81,
+      "views": 84,
       "likes": 0,
       "durationSec": 17
     },
@@ -190,7 +230,7 @@
       "channel": "WON",
       "publishedAt": "2026-11-27T15:00:03Z",
       "thumb": "https://i.ytimg.com/vi/1IQxkHwfjMw/hqdefault.jpg",
-      "views": 120,
+      "views": 121,
       "likes": 0,
       "durationSec": 41
     },
@@ -200,48 +240,18 @@
       "channel": "밍쿠",
       "publishedAt": "2026-11-26T05:45:10Z",
       "thumb": "https://i.ytimg.com/vi/rnOybJt4Q_U/hqdefault.jpg",
-      "views": 5458,
+      "views": 5505,
       "likes": 54,
       "durationSec": 71
     },
     {
-      "id": "iD6mk_MRRjc",
-      "title": "흰 늑대에게 갑옷을 선물했더니 생긴 일 #붉은사막 #CrimsonDesert #붉은사막공략 #shorts",
-      "channel": "NinDol",
-      "publishedAt": "2026-11-26T04:11:43Z",
-      "thumb": "https://i.ytimg.com/vi/iD6mk_MRRjc/hqdefault.jpg",
-      "views": 15150,
-      "likes": 180,
-      "durationSec": 32
-    },
-    {
-      "id": "9BOy1LQfI5k",
-      "title": "붉은사막은 경치 구경도 방심하면 안 됨 #붉은사막 #Shorts",
-      "channel": "FrankSrirachaGaming",
-      "publishedAt": "2026-11-24T21:00:32Z",
-      "thumb": "https://i.ytimg.com/vi/9BOy1LQfI5k/hqdefault.jpg",
-      "views": 721,
-      "likes": 5,
-      "durationSec": 16
-    },
-    {
-      "id": "Ee7Y8OMDQa0",
-      "title": "붉은사막 붉은사막 첫 대형 DLC 공개 #Shorts",
-      "channel": "껨다",
-      "publishedAt": "2026-11-23T23:44:20Z",
-      "thumb": "https://i.ytimg.com/vi/Ee7Y8OMDQa0/hqdefault.jpg",
-      "views": 35,
-      "likes": 0,
-      "durationSec": 20
-    },
-    {
-      "id": "XD44ylzu6qc",
-      "title": "이걸 어떻게 막으라는 거야? | 이걸 어떻게 막으라는 거야? #붉은사막 #Shorts",
-      "channel": "FrankSrirachaGaming",
-      "publishedAt": "2026-11-23T21:00:18Z",
-      "thumb": "https://i.ytimg.com/vi/XD44ylzu6qc/hqdefault.jpg",
-      "views": 965,
-      "likes": 2,
+      "id": "PmlSa1X2di0",
+      "title": "내 배에서 다 내려 !! #붉은사막 #붉사 #게임 #shorts #CrimsonDesert #CD #Game #Shorts",
+      "channel": "깡철이",
+      "publishedAt": "2026-11-23T03:40:45Z",
+      "thumb": "https://i.ytimg.com/vi/PmlSa1X2di0/hqdefault.jpg",
+      "views": 1059,
+      "likes": 6,
       "durationSec": 28
     },
     {
@@ -250,7 +260,7 @@
       "channel": "FrankSrirachaGaming",
       "publishedAt": "2026-11-22T21:00:02Z",
       "thumb": "https://i.ytimg.com/vi/-7xxozqt-24/hqdefault.jpg",
-      "views": 1018,
+      "views": 1019,
       "likes": 5,
       "durationSec": 26
     },
@@ -260,9 +270,19 @@
       "channel": "NinDol",
       "publishedAt": "2026-11-22T11:57:45Z",
       "thumb": "https://i.ytimg.com/vi/T6fsmYN5g7Q/hqdefault.jpg",
-      "views": 7692,
+      "views": 7705,
       "likes": 70,
       "durationSec": 27
+    },
+    {
+      "id": "hl2HWBJnPHU",
+      "title": "야행성 게이머에게 최악인 게임 #붉은사막 #Shorts",
+      "channel": "FrankSrirachaGaming",
+      "publishedAt": "2026-11-22T09:00:37Z",
+      "thumb": "https://i.ytimg.com/vi/hl2HWBJnPHU/hqdefault.jpg",
+      "views": 1225,
+      "likes": 4,
+      "durationSec": 17
     },
     {
       "id": "QkLZx_mL35s",
@@ -270,7 +290,7 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-11-22T03:00:10Z",
       "thumb": "https://i.ytimg.com/vi/QkLZx_mL35s/hqdefault.jpg",
-      "views": 3123,
+      "views": 3129,
       "likes": 32,
       "durationSec": 116
     },
@@ -280,9 +300,19 @@
       "channel": "NinDol",
       "publishedAt": "2026-11-21T09:30:32Z",
       "thumb": "https://i.ytimg.com/vi/U93mVTYz7XU/hqdefault.jpg",
-      "views": 7244,
+      "views": 7265,
       "likes": 98,
       "durationSec": 35
+    },
+    {
+      "id": "sfOdSB0fv3w",
+      "title": "붉은사막 어비스 완료한 날 2026-11-21... #붉은사막 #붉사 #게임 #shorts #CrimsonDesert #CD #Game #Shorts",
+      "channel": "깡철이",
+      "publishedAt": "2026-11-21T09:02:47Z",
+      "thumb": "https://i.ytimg.com/vi/sfOdSB0fv3w/hqdefault.jpg",
+      "views": 1354,
+      "likes": 4,
+      "durationSec": 129
     },
     {
       "id": "FCYYffc5qDo",
@@ -290,8 +320,8 @@
       "channel": "디펜스배틀",
       "publishedAt": "2026-11-21T08:00:37Z",
       "thumb": "https://i.ytimg.com/vi/FCYYffc5qDo/hqdefault.jpg",
-      "views": 45769,
-      "likes": 472,
+      "views": 45876,
+      "likes": 473,
       "durationSec": 86
     },
     {
@@ -300,19 +330,19 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-11-21T03:00:07Z",
       "thumb": "https://i.ytimg.com/vi/sepmX5go-8g/hqdefault.jpg",
-      "views": 3726,
-      "likes": 31,
+      "views": 3730,
+      "likes": 32,
       "durationSec": 95
     },
     {
-      "id": "l96Qz-4yWco",
-      "title": "출시 전날 주가가 30%나 빠진 게임 #붉은사막 #shorts",
-      "channel": "지금 그 게임",
-      "publishedAt": "2026-11-20T10:00:30Z",
-      "thumb": "https://i.ytimg.com/vi/l96Qz-4yWco/hqdefault.jpg",
-      "views": 2042,
-      "likes": 3,
-      "durationSec": 46
+      "id": "ohFkzRmpMKQ",
+      "title": "도박판에서 사기꾼 잡는 법｜붉은사막",
+      "channel": "겜파카",
+      "publishedAt": "2026-11-20T10:52:40Z",
+      "thumb": "https://i.ytimg.com/vi/ohFkzRmpMKQ/hqdefault.jpg",
+      "views": 3009,
+      "likes": 10,
+      "durationSec": 32
     },
     {
       "id": "Ow0CyV9Isig",
@@ -320,29 +350,9 @@
       "channel": "NinDol",
       "publishedAt": "2026-11-19T10:38:25Z",
       "thumb": "https://i.ytimg.com/vi/Ow0CyV9Isig/hqdefault.jpg",
-      "views": 5641,
+      "views": 5647,
       "likes": 80,
       "durationSec": 30
-    },
-    {
-      "id": "Oo8ZNgW1YUE",
-      "title": "한국 게임 역사상 처음 나온 미친 기록 #붉은사막 #CrimsonDesert #펄어비스 #게임대상 #2026대한민국게임대상 #국산게임 #게임뉴스 #게임이슈 #게임쇼츠 #Shorts",
-      "channel": "놀이가락",
-      "publishedAt": "2026-11-19T09:46:15Z",
-      "thumb": "https://i.ytimg.com/vi/Oo8ZNgW1YUE/hqdefault.jpg",
-      "views": 1270,
-      "likes": 4,
-      "durationSec": 22
-    },
-    {
-      "id": "xICK6goBlLI",
-      "title": "붉은사막, 게임대상 8관왕… 역대 최다 기록 #shorts",
-      "channel": "냥부장의 쉬운 뉴스",
-      "publishedAt": "2026-11-19T00:30:52Z",
-      "thumb": "https://i.ytimg.com/vi/xICK6goBlLI/hqdefault.jpg",
-      "views": 1274,
-      "likes": 7,
-      "durationSec": 36
     },
     {
       "id": "81U4xYKoKK0",
@@ -360,39 +370,19 @@
       "channel": "NinDol",
       "publishedAt": "2026-11-18T13:50:59Z",
       "thumb": "https://i.ytimg.com/vi/y35x1AxKWHM/hqdefault.jpg",
-      "views": 5849,
+      "views": 5852,
       "likes": 99,
       "durationSec": 32
     },
     {
-      "id": "TZK8OuoYGvg",
-      "title": "붉은사막, 2026 대한민국 게임대상 대상… 게임대상 첫 8관왕 #붉은사막 #shorts",
-      "channel": "로딩뉴스",
-      "publishedAt": "2026-11-18T10:14:25Z",
-      "thumb": "https://i.ytimg.com/vi/TZK8OuoYGvg/hqdefault.jpg",
-      "views": 1424,
-      "likes": 13,
-      "durationSec": 49
-    },
-    {
-      "id": "nyoXxkamMsk",
-      "title": "붉은사막·아이온2·미메시스까지｜대한민국 게임대상 오늘 오후 4시",
-      "channel": "게임인",
-      "publishedAt": "2026-11-18T05:00:38Z",
-      "thumb": "https://i.ytimg.com/vi/nyoXxkamMsk/hqdefault.jpg",
-      "views": 583,
-      "likes": 0,
-      "durationSec": 31
-    },
-    {
-      "id": "ok7rME1Shmo",
-      "title": "스스로 독니를 뽑은 뱀이 있다고?! #붉은사막 #CrimsonDesert #붉은사막공략 #심연의독니 #Shorts",
-      "channel": "NinDol",
-      "publishedAt": "2026-11-18T04:15:21Z",
-      "thumb": "https://i.ytimg.com/vi/ok7rME1Shmo/hqdefault.jpg",
-      "views": 26531,
-      "likes": 240,
-      "durationSec": 28
+      "id": "3niyvrMHbuw",
+      "title": "[붉은사막] 절벽에서 집어 던졌더니 청혼 승락하는 지혜의 마녀 친밀도 수준 ㅋㅋㅋ  #붉은사막미지의여정 #엘로웬 #지혜의마녀",
+      "channel": "퇴근후플스",
+      "publishedAt": "2026-11-17T18:07:06Z",
+      "thumb": "https://i.ytimg.com/vi/3niyvrMHbuw/hqdefault.jpg",
+      "views": 6590,
+      "likes": 19,
+      "durationSec": 116
     },
     {
       "id": "IPHuHwo3A8U",
@@ -400,7 +390,7 @@
       "channel": "붉게물들다",
       "publishedAt": "2026-11-17T14:24:35Z",
       "thumb": "https://i.ytimg.com/vi/IPHuHwo3A8U/hqdefault.jpg",
-      "views": 4954,
+      "views": 4983,
       "likes": 96,
       "durationSec": 49
     },
@@ -410,19 +400,19 @@
       "channel": "NinDol",
       "publishedAt": "2026-11-17T08:34:39Z",
       "thumb": "https://i.ytimg.com/vi/OaVd6RHG1J0/hqdefault.jpg",
-      "views": 12725,
+      "views": 12733,
       "likes": 103,
       "durationSec": 29
     },
     {
-      "id": "Xf99JwRKqek",
-      "title": "붉은사막 미용실  #shorts  #게임",
-      "channel": "한서이 SEOI LAND",
-      "publishedAt": "2026-11-17T03:00:01Z",
-      "thumb": "https://i.ytimg.com/vi/Xf99JwRKqek/hqdefault.jpg",
-      "views": 6457,
-      "likes": 50,
-      "durationSec": 31
+      "id": "gOx2A0EiTMA",
+      "title": "붉은사막 DLC｜섬 나무그늘 아래 숨은 반지 위치",
+      "channel": "붉게물들다",
+      "publishedAt": "2026-11-16T15:38:13Z",
+      "thumb": "https://i.ytimg.com/vi/gOx2A0EiTMA/hqdefault.jpg",
+      "views": 8801,
+      "likes": 85,
+      "durationSec": 81
     },
     {
       "id": "J0ztiU90amc",
@@ -435,12 +425,22 @@
       "durationSec": 37
     },
     {
+      "id": "8pU4XRrzXy8",
+      "title": "때리는 놈도 기분 나쁜 무기 😨 #붉은사막 #CrimsonDesert #붉은사막공략 #족장의철퇴 #Shorts",
+      "channel": "NinDol",
+      "publishedAt": "2026-11-16T06:05:04Z",
+      "thumb": "https://i.ytimg.com/vi/8pU4XRrzXy8/hqdefault.jpg",
+      "views": 6761,
+      "likes": 57,
+      "durationSec": 24
+    },
+    {
       "id": "7Lb-oQ8RwhQ",
       "title": "고수들만 한다는 원하는대로 맞아주기 #붉은사막 #shorts",
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-11-16T03:00:38Z",
       "thumb": "https://i.ytimg.com/vi/7Lb-oQ8RwhQ/hqdefault.jpg",
-      "views": 3353,
+      "views": 3356,
       "likes": 43,
       "durationSec": 123
     },
@@ -450,19 +450,9 @@
       "channel": "NinDol",
       "publishedAt": "2026-11-15T12:09:05Z",
       "thumb": "https://i.ytimg.com/vi/piZJOgaFVLM/hqdefault.jpg",
-      "views": 29258,
+      "views": 29317,
       "likes": 184,
       "durationSec": 30
-    },
-    {
-      "id": "SfAFEyFkhzw",
-      "title": "섬인 줄 알았는데 살아 있었습니다 🐋 #붉은사막 #CrimsonDesert #붉은사막공략 #대왕고래 #Shorts",
-      "channel": "NinDol",
-      "publishedAt": "2026-11-14T14:02:15Z",
-      "thumb": "https://i.ytimg.com/vi/SfAFEyFkhzw/hqdefault.jpg",
-      "views": 8721,
-      "likes": 61,
-      "durationSec": 34
     },
     {
       "id": "steorr6OGzg",
@@ -470,7 +460,7 @@
       "channel": "NinDol",
       "publishedAt": "2026-11-14T02:50:18Z",
       "thumb": "https://i.ytimg.com/vi/steorr6OGzg/hqdefault.jpg",
-      "views": 11504,
+      "views": 11512,
       "likes": 95,
       "durationSec": 26
     },
@@ -480,7 +470,7 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-14T02:11:52Z",
       "thumb": "https://i.ytimg.com/vi/_hbexErRzfg/hqdefault.jpg",
-      "views": 7009,
+      "views": 7029,
       "likes": 63,
       "durationSec": 47
     },
@@ -490,7 +480,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-14T00:00:23Z",
       "thumb": "https://i.ytimg.com/vi/LMJFzjoIf-8/hqdefault.jpg",
-      "views": 2057,
+      "views": 2063,
       "likes": 10,
       "durationSec": 145
     },
@@ -505,13 +495,33 @@
       "durationSec": 113
     },
     {
+      "id": "Jbkqd0DN008",
+      "title": "붉은사막 쇼츠 🔥메마른진실 어비스공략! 진짜 잘만들어놨네요 ㄷㄷ #Shorts #붉은사막쇼츠 #Crimsondesertshorts",
+      "channel": "크리티컬딜러[CDGames]",
+      "publishedAt": "2026-11-13T23:00:36Z",
+      "thumb": "https://i.ytimg.com/vi/Jbkqd0DN008/hqdefault.jpg",
+      "views": 2108,
+      "likes": 21,
+      "durationSec": 161
+    },
+    {
+      "id": "VxZycOFuSr4",
+      "title": "붉은사막 쇼츠 🔥붉은사막 검은곰과붉은연기 공략! 다~해봤습니다! #Shorts #붉은사막쇼츠 #Crimsondesertshorts",
+      "channel": "크리티컬딜러[CDGames]",
+      "publishedAt": "2026-11-13T22:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/VxZycOFuSr4/hqdefault.jpg",
+      "views": 3437,
+      "likes": 18,
+      "durationSec": 86
+    },
+    {
       "id": "X1zzqzm234U",
       "title": "해적 런 시키는 거북선의 위엄 #shorts #붉은사막",
       "channel": "박짱쿠",
       "publishedAt": "2026-11-13T01:00:04Z",
       "thumb": "https://i.ytimg.com/vi/X1zzqzm234U/hqdefault.jpg",
-      "views": 42301,
-      "likes": 341,
+      "views": 42867,
+      "likes": 344,
       "durationSec": 124
     },
     {
@@ -520,7 +530,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-13T00:30:20Z",
       "thumb": "https://i.ytimg.com/vi/r6_INWLrJfM/hqdefault.jpg",
-      "views": 4500,
+      "views": 4510,
       "likes": 13,
       "durationSec": 180
     },
@@ -530,7 +540,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-12T23:10:39Z",
       "thumb": "https://i.ytimg.com/vi/57vf7ImQEWE/hqdefault.jpg",
-      "views": 1805,
+      "views": 1806,
       "likes": 16,
       "durationSec": 73
     },
@@ -540,7 +550,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-12T22:40:01Z",
       "thumb": "https://i.ytimg.com/vi/7owIvwNB9lg/hqdefault.jpg",
-      "views": 10059,
+      "views": 10063,
       "likes": 89,
       "durationSec": 91
     },
@@ -550,7 +560,7 @@
       "channel": "붉게물들다",
       "publishedAt": "2026-11-12T14:59:00Z",
       "thumb": "https://i.ytimg.com/vi/CuhhVCgUjKM/hqdefault.jpg",
-      "views": 5223,
+      "views": 5251,
       "likes": 53,
       "durationSec": 82
     },
@@ -560,7 +570,7 @@
       "channel": "짧소리",
       "publishedAt": "2026-11-12T02:00:22Z",
       "thumb": "https://i.ytimg.com/vi/mfFl1m9kGQ8/hqdefault.jpg",
-      "views": 64585,
+      "views": 64588,
       "likes": 289,
       "durationSec": 32
     },
@@ -570,7 +580,7 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-12T01:00:36Z",
       "thumb": "https://i.ytimg.com/vi/p8pmtNAQdhE/hqdefault.jpg",
-      "views": 5875,
+      "views": 5883,
       "likes": 64,
       "durationSec": 60
     },
@@ -580,7 +590,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-11T23:00:23Z",
       "thumb": "https://i.ytimg.com/vi/ib0ZTK6UR5g/hqdefault.jpg",
-      "views": 1149,
+      "views": 1150,
       "likes": 6,
       "durationSec": 162
     },
@@ -600,7 +610,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-11T22:00:20Z",
       "thumb": "https://i.ytimg.com/vi/rbtFFLJYcPk/hqdefault.jpg",
-      "views": 2125,
+      "views": 2128,
       "likes": 7,
       "durationSec": 162
     },
@@ -610,7 +620,7 @@
       "channel": "얼린초밥",
       "publishedAt": "2026-11-11T14:29:28Z",
       "thumb": "https://i.ytimg.com/vi/7o9egFfiLFE/hqdefault.jpg",
-      "views": 11595,
+      "views": 11717,
       "likes": 27,
       "durationSec": 29
     },
@@ -620,7 +630,7 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-11T03:20:02Z",
       "thumb": "https://i.ytimg.com/vi/QeDs2g76Njo/hqdefault.jpg",
-      "views": 5127,
+      "views": 5145,
       "likes": 43,
       "durationSec": 51
     },
@@ -630,7 +640,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-10T23:30:03Z",
       "thumb": "https://i.ytimg.com/vi/1qeBGLT3E94/hqdefault.jpg",
-      "views": 1760,
+      "views": 1762,
       "likes": 11,
       "durationSec": 80
     },
@@ -640,7 +650,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-10T23:00:31Z",
       "thumb": "https://i.ytimg.com/vi/a0XiQQ7nVbw/hqdefault.jpg",
-      "views": 909,
+      "views": 910,
       "likes": 3,
       "durationSec": 112
     },
@@ -660,7 +670,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-10T22:00:27Z",
       "thumb": "https://i.ytimg.com/vi/hb1zLVw1HnQ/hqdefault.jpg",
-      "views": 1900,
+      "views": 1904,
       "likes": 13,
       "durationSec": 151
     },
@@ -670,7 +680,7 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-11-10T03:00:00Z",
       "thumb": "https://i.ytimg.com/vi/W40qc8oPTN4/hqdefault.jpg",
-      "views": 3347,
+      "views": 3348,
       "likes": 33,
       "durationSec": 115
     },
@@ -690,8 +700,8 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-09T03:06:17Z",
       "thumb": "https://i.ytimg.com/vi/_mfWRssAvmo/hqdefault.jpg",
-      "views": 22177,
-      "likes": 128,
+      "views": 22234,
+      "likes": 129,
       "durationSec": 58
     },
     {
@@ -700,7 +710,7 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-11-09T03:00:03Z",
       "thumb": "https://i.ytimg.com/vi/1f6cxSqUcd8/hqdefault.jpg",
-      "views": 5397,
+      "views": 5399,
       "likes": 58,
       "durationSec": 62
     },
@@ -710,7 +720,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-08T23:00:32Z",
       "thumb": "https://i.ytimg.com/vi/h8f0gzeQ3O8/hqdefault.jpg",
-      "views": 1723,
+      "views": 1729,
       "likes": 4,
       "durationSec": 103
     },
@@ -720,7 +730,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-08T22:30:34Z",
       "thumb": "https://i.ytimg.com/vi/5eUGDA7WKnU/hqdefault.jpg",
-      "views": 1831,
+      "views": 1833,
       "likes": 11,
       "durationSec": 151
     },
@@ -750,7 +760,7 @@
       "channel": "붉게물들다",
       "publishedAt": "2026-11-08T01:55:37Z",
       "thumb": "https://i.ytimg.com/vi/3wZMhFw35Nk/hqdefault.jpg",
-      "views": 4984,
+      "views": 4992,
       "likes": 29,
       "durationSec": 75
     },
@@ -760,7 +770,7 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-08T01:24:32Z",
       "thumb": "https://i.ytimg.com/vi/iGrCuIZLQJE/hqdefault.jpg",
-      "views": 8001,
+      "views": 8005,
       "likes": 139,
       "durationSec": 45
     },
@@ -790,7 +800,7 @@
       "channel": "크리티컬딜러[CDGames]",
       "publishedAt": "2026-11-07T22:00:39Z",
       "thumb": "https://i.ytimg.com/vi/0wS5CKxq_QI/hqdefault.jpg",
-      "views": 3379,
+      "views": 3382,
       "likes": 20,
       "durationSec": 145
     },
@@ -810,7 +820,7 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-07T02:00:36Z",
       "thumb": "https://i.ytimg.com/vi/ArxxvPOjqXs/hqdefault.jpg",
-      "views": 36799,
+      "views": 36813,
       "likes": 152,
       "durationSec": 27
     },
@@ -820,7 +830,7 @@
       "channel": "도파민박스",
       "publishedAt": "2026-11-06T02:45:56Z",
       "thumb": "https://i.ytimg.com/vi/gnY8l8CGnEc/hqdefault.jpg",
-      "views": 4658,
+      "views": 4668,
       "likes": 33,
       "durationSec": 101
     },
@@ -830,7 +840,7 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-05T02:48:02Z",
       "thumb": "https://i.ytimg.com/vi/uVFxUvR9l-Y/hqdefault.jpg",
-      "views": 6321,
+      "views": 6322,
       "likes": 48,
       "durationSec": 72
     },
@@ -840,7 +850,7 @@
       "channel": "박짱쿠",
       "publishedAt": "2026-11-05T00:00:58Z",
       "thumb": "https://i.ytimg.com/vi/1zvxldWiFc4/hqdefault.jpg",
-      "views": 31932,
+      "views": 31985,
       "likes": 107,
       "durationSec": 24
     },
@@ -860,7 +870,7 @@
       "channel": "도파민박스",
       "publishedAt": "2026-11-04T13:49:03Z",
       "thumb": "https://i.ytimg.com/vi/fy5UTAxrqvY/hqdefault.jpg",
-      "views": 7235,
+      "views": 7242,
       "likes": 56,
       "durationSec": 87
     },
@@ -870,7 +880,7 @@
       "channel": "성꼬락",
       "publishedAt": "2026-11-04T13:38:46Z",
       "thumb": "https://i.ytimg.com/vi/t0bxL411_o4/hqdefault.jpg",
-      "views": 26437,
+      "views": 26515,
       "likes": 366,
       "durationSec": 41
     },
@@ -900,7 +910,7 @@
       "channel": "센터로드TV",
       "publishedAt": "2026-11-02T03:48:15Z",
       "thumb": "https://i.ytimg.com/vi/irM6DeF914Q/hqdefault.jpg",
-      "views": 8043,
+      "views": 8052,
       "likes": 81,
       "durationSec": 121
     },
@@ -910,7 +920,7 @@
       "channel": "센터로드TV",
       "publishedAt": "2026-11-01T10:22:26Z",
       "thumb": "https://i.ytimg.com/vi/L8-tAQX1kHc/hqdefault.jpg",
-      "views": 23127,
+      "views": 23129,
       "likes": 150,
       "durationSec": 28
     },
@@ -920,9 +930,19 @@
       "channel": "센터로드TV",
       "publishedAt": "2026-11-01T06:18:53Z",
       "thumb": "https://i.ytimg.com/vi/tiI2jRd4FIE/hqdefault.jpg",
-      "views": 12398,
+      "views": 12407,
       "likes": 111,
       "durationSec": 75
+    },
+    {
+      "id": "10kPIXfnalg",
+      "title": "게임에 거북선을 넣은 AAA게임 근황ㅋㅋㅋ | 붉은사막 DLC",
+      "channel": "위치이동 동아리",
+      "publishedAt": "2026-11-01T06:11:49Z",
+      "thumb": "https://i.ytimg.com/vi/10kPIXfnalg/hqdefault.jpg",
+      "views": 103524,
+      "likes": 1103,
+      "durationSec": 29
     },
     {
       "id": "ubqOVOIW-ng",
@@ -940,7 +960,7 @@
       "channel": "유게임즈 UGames",
       "publishedAt": "2026-10-31T13:06:26Z",
       "thumb": "https://i.ytimg.com/vi/Bws1LjeCKkQ/hqdefault.jpg",
-      "views": 30250,
+      "views": 30306,
       "likes": 128,
       "durationSec": 24
     },
@@ -950,7 +970,7 @@
       "channel": "루믹",
       "publishedAt": "2026-10-31T06:00:29Z",
       "thumb": "https://i.ytimg.com/vi/8Ia9zvlh8Xc/hqdefault.jpg",
-      "views": 46102,
+      "views": 46122,
       "likes": 294,
       "durationSec": 30
     },
@@ -960,7 +980,7 @@
       "channel": "성꼬락",
       "publishedAt": "2026-10-31T04:32:49Z",
       "thumb": "https://i.ytimg.com/vi/oahTC7ZL6Ls/hqdefault.jpg",
-      "views": 29696,
+      "views": 29716,
       "likes": 222,
       "durationSec": 28
     },
@@ -970,7 +990,7 @@
       "channel": "유게임즈 UGames",
       "publishedAt": "2026-10-30T23:25:20Z",
       "thumb": "https://i.ytimg.com/vi/Vku07KCxGyo/hqdefault.jpg",
-      "views": 51780,
+      "views": 51808,
       "likes": 226,
       "durationSec": 34
     },
@@ -980,8 +1000,8 @@
       "channel": "홍자반",
       "publishedAt": "2026-10-30T17:01:26Z",
       "thumb": "https://i.ytimg.com/vi/F_v8mo5R59k/hqdefault.jpg",
-      "views": 17313,
-      "likes": 134,
+      "views": 17384,
+      "likes": 135,
       "durationSec": 79
     },
     {
@@ -990,8 +1010,8 @@
       "channel": "성꼬락",
       "publishedAt": "2026-10-30T12:49:35Z",
       "thumb": "https://i.ytimg.com/vi/DmqfIwt3a78/hqdefault.jpg",
-      "views": 81458,
-      "likes": 565,
+      "views": 81505,
+      "likes": 566,
       "durationSec": 31
     },
     {
@@ -1010,7 +1030,7 @@
       "channel": "루믹",
       "publishedAt": "2026-10-30T03:30:20Z",
       "thumb": "https://i.ytimg.com/vi/WYA_CdPTWTg/hqdefault.jpg",
-      "views": 16534,
+      "views": 16537,
       "likes": 151,
       "durationSec": 52
     },
@@ -1020,7 +1040,7 @@
       "channel": "성꼬락",
       "publishedAt": "2026-10-27T10:33:13Z",
       "thumb": "https://i.ytimg.com/vi/e2xje2x3obc/hqdefault.jpg",
-      "views": 15896,
+      "views": 15906,
       "likes": 63,
       "durationSec": 20
     },
@@ -1030,7 +1050,7 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-10-27T03:00:33Z",
       "thumb": "https://i.ytimg.com/vi/OVhBsm0FkwY/hqdefault.jpg",
-      "views": 2377,
+      "views": 2378,
       "likes": 28,
       "durationSec": 57
     },
@@ -1040,7 +1060,7 @@
       "channel": "짧아유",
       "publishedAt": "2026-10-26T23:30:01Z",
       "thumb": "https://i.ytimg.com/vi/UQmuUHuMbi8/hqdefault.jpg",
-      "views": 11301,
+      "views": 11303,
       "likes": 68,
       "durationSec": 42
     },
@@ -1050,7 +1070,7 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-10-16T03:00:04Z",
       "thumb": "https://i.ytimg.com/vi/xfieaAj8OAU/hqdefault.jpg",
-      "views": 2329,
+      "views": 2330,
       "likes": 38,
       "durationSec": 59
     },
@@ -1060,7 +1080,7 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-10-15T03:00:31Z",
       "thumb": "https://i.ytimg.com/vi/6RwG6u_S--c/hqdefault.jpg",
-      "views": 50072,
+      "views": 50075,
       "likes": 215,
       "durationSec": 62
     },
@@ -1070,7 +1090,7 @@
       "channel": "BanaMongki",
       "publishedAt": "2026-10-11T12:36:43Z",
       "thumb": "https://i.ytimg.com/vi/e_FctImq8MY/hqdefault.jpg",
-      "views": 37031,
+      "views": 37048,
       "likes": 361,
       "durationSec": 48
     },
@@ -1080,7 +1100,7 @@
       "channel": "한서이 SEOI LAND",
       "publishedAt": "2026-10-08T03:00:11Z",
       "thumb": "https://i.ytimg.com/vi/QgoK18FbI_c/hqdefault.jpg",
-      "views": 5146,
+      "views": 5149,
       "likes": 56,
       "durationSec": 117
     },
@@ -1120,7 +1140,7 @@
       "channel": "포동단",
       "publishedAt": "2026-09-27T08:30:30Z",
       "thumb": "https://i.ytimg.com/vi/I0q0pTvsHlw/hqdefault.jpg",
-      "views": 11107,
+      "views": 11109,
       "likes": 140,
       "durationSec": 34
     },
@@ -1140,8 +1160,8 @@
       "channel": "포동단",
       "publishedAt": "2026-09-25T08:30:04Z",
       "thumb": "https://i.ytimg.com/vi/l325-KBRK_0/hqdefault.jpg",
-      "views": 371968,
-      "likes": 3207,
+      "views": 372069,
+      "likes": 3208,
       "durationSec": 50
     },
     {
@@ -1160,7 +1180,7 @@
       "channel": "포동단",
       "publishedAt": "2026-09-22T08:30:26Z",
       "thumb": "https://i.ytimg.com/vi/P6Xp-T1xBxE/hqdefault.jpg",
-      "views": 15454,
+      "views": 15458,
       "likes": 126,
       "durationSec": 50
     },
@@ -1180,7 +1200,7 @@
       "channel": "포동단",
       "publishedAt": "2026-09-21T08:30:06Z",
       "thumb": "https://i.ytimg.com/vi/Nos8cTDB7u4/hqdefault.jpg",
-      "views": 20854,
+      "views": 20857,
       "likes": 100,
       "durationSec": 46
     },
@@ -1210,7 +1230,7 @@
       "channel": "NinDol",
       "publishedAt": "2026-09-16T13:54:58Z",
       "thumb": "https://i.ytimg.com/vi/1JMSpKi9Pr8/hqdefault.jpg",
-      "views": 29318,
+      "views": 29330,
       "likes": 163,
       "durationSec": 34
     },
@@ -1220,7 +1240,7 @@
       "channel": "죠단거",
       "publishedAt": "2026-09-15T14:45:33Z",
       "thumb": "https://i.ytimg.com/vi/Cxwpkv55bHI/hqdefault.jpg",
-      "views": 1348,
+      "views": 1349,
       "likes": 12,
       "durationSec": 14
     },
@@ -1275,22 +1295,12 @@
       "durationSec": 43
     },
     {
-      "id": "k4i7CXv21rQ",
-      "title": "복수의 사신이 된 클리프 | 붉은사막 2.0",
-      "channel": "포동단",
-      "publishedAt": "2026-09-11T08:30:20Z",
-      "thumb": "https://i.ytimg.com/vi/k4i7CXv21rQ/hqdefault.jpg",
-      "views": 3658,
-      "likes": 41,
-      "durationSec": 53
-    },
-    {
       "id": "uF9Olw0HgH0",
       "title": "갈아엎은 수준의 데미니스 스토리 | 붉은사막 2.0",
       "channel": "포동단",
       "publishedAt": "2026-09-10T08:30:30Z",
       "thumb": "https://i.ytimg.com/vi/uF9Olw0HgH0/hqdefault.jpg",
-      "views": 39563,
+      "views": 39569,
       "likes": 183,
       "durationSec": 52
     },
@@ -1300,8 +1310,8 @@
       "channel": "포동단",
       "publishedAt": "2026-09-08T08:30:15Z",
       "thumb": "https://i.ytimg.com/vi/_jU39uH6EcI/hqdefault.jpg",
-      "views": 7982,
-      "likes": 47,
+      "views": 8006,
+      "likes": 49,
       "durationSec": 47
     },
     {
@@ -1313,6 +1323,16 @@
       "views": 2120,
       "likes": 14,
       "durationSec": 55
+    },
+    {
+      "id": "FMghA28FLTY",
+      "title": "[붉은사막] 조작감 jote 세요 #붉은사막 #긴세로 #웃긴쇼츠",
+      "channel": "긴세로 클립모음",
+      "publishedAt": "2026-09-06T02:33:35Z",
+      "thumb": "https://i.ytimg.com/vi/FMghA28FLTY/hqdefault.jpg",
+      "views": 163,
+      "likes": 2,
+      "durationSec": 19
     },
     {
       "id": "a4VeqdnZBYM",
@@ -1390,7 +1410,7 @@
       "channel": "견적왕",
       "publishedAt": "2026-08-08T02:53:53Z",
       "thumb": "https://i.ytimg.com/vi/0IjUUehPKG4/hqdefault.jpg",
-      "views": 2792,
+      "views": 2795,
       "likes": 6,
       "durationSec": 47
     },
@@ -1410,8 +1430,8 @@
       "channel": "낭플 NANGPLE",
       "publishedAt": "2026-07-31T10:07:21Z",
       "thumb": "https://i.ytimg.com/vi/WJdhjb_x8Dg/hqdefault.jpg",
-      "views": 783810,
-      "likes": 11697,
+      "views": 783901,
+      "likes": 11699,
       "durationSec": 38
     },
     {
@@ -1483,26 +1503,6 @@
       "views": 7844,
       "likes": 43,
       "durationSec": 25
-    },
-    {
-      "id": "hXAMHhhjdJs",
-      "title": "붉은사막 비밀공간 와이번의성역 의식의 공간 보물은 최고급 리너드 양손대포 #붉은사막 #붉은사막공략 #crimsondesertgameplay",
-      "channel": "퇴근후플스",
-      "publishedAt": "2026-07-12T03:00:32Z",
-      "thumb": "https://i.ytimg.com/vi/hXAMHhhjdJs/hqdefault.jpg",
-      "views": 16196,
-      "likes": 177,
-      "durationSec": 41
-    },
-    {
-      "id": "WESEqfe2Ptk",
-      "title": "[붉은사막] 여전사 데미안 #gaming #fortnite #gamer#Shorts #붉은사막 #데미안 #여전사 #붉은사막데미안 #걸크러시 #게임쇼츠",
-      "channel": "겜도릭스",
-      "publishedAt": "2026-07-07T06:04:37Z",
-      "thumb": "https://i.ytimg.com/vi/WESEqfe2Ptk/hqdefault.jpg",
-      "views": 2939,
-      "likes": 33,
-      "durationSec": 173
     }
   ]
 }
